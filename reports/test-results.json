@@ -1,0 +1,604 @@
+{
+  "config": {
+    "configFile": "/home/naveen/workspace/assignments/playwright.config.ts",
+    "rootDir": "/home/naveen/workspace/assignments/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": "/home/naveen/workspace/assignments/utils/global-setup.ts",
+    "globalTeardown": "/home/naveen/workspace/assignments/utils/global-teardown.ts",
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "reports/html-report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/test-results.json"
+        }
+      ],
+      [
+        "/home/naveen/workspace/assignments/node_modules/allure-playwright/dist/cjs/index.js",
+        {
+          "detail": true,
+          "outputFolder": "allure-results",
+          "suiteTitle": false,
+          "environmentInfo": {
+            "Test Environment": "local",
+            "Browser": "Multi-browser",
+            "OS": "linux",
+            "Node Version": "v22.19.0"
+          }
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "/home/naveen/workspace/assignments/test-results/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/naveen/workspace/assignments/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 90000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "test-case-1-register-user.spec.ts",
+      "file": "test-case-1-register-user.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Test Case 1: Register User",
+          "file": "test-case-1-register-user.spec.ts",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should successfully register a new user @smoke @registration @success",
+              "ok": true,
+              "tags": [
+                "smoke",
+                "registration",
+                "success"
+              ],
+              "tests": [
+                {
+                  "timeout": 120000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8365,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[2025-09-17T11:47:44.316Z] [STEP] [Register User] Step 1-3: Launch browser and navigate to home page\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:47:47.314Z] [STEP] [Register User] Step 4-5: Click Signup/Login button and verify signup section\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:47:47.797Z] [STEP] [Register User] Step 6-7: Enter name and email, click Signup\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:47:48.220Z] [STEP] [Register User] Step 8: Verify account information page is displayed\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:47:48.372Z] [STEP] [Register User] Step 9-12: Fill account details and address information\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:47:49.937Z] [STEP] [Register User] Step 13-14: Verify account created\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:47:50.040Z] [STEP] [Register User] Step 15-16: Click Continue and verify user is logged in\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:47:50.595Z] [INFO] [Register User] Test Case 1 completed successfully\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-17T11:47:44.141Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NDQuMzE2Wl0gW1NURVBdIFtSZWdpc3RlciBVc2VyXSBTdGVwIDEtMzogTGF1bmNoIGJyb3dzZXIgYW5kIG5hdmlnYXRlIHRvIGhvbWUgcGFnZQ=="
+                        },
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NDcuMzE0Wl0gW1NURVBdIFtSZWdpc3RlciBVc2VyXSBTdGVwIDQtNTogQ2xpY2sgU2lnbnVwL0xvZ2luIGJ1dHRvbiBhbmQgdmVyaWZ5IHNpZ251cCBzZWN0aW9u"
+                        },
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NDcuNzk3Wl0gW1NURVBdIFtSZWdpc3RlciBVc2VyXSBTdGVwIDYtNzogRW50ZXIgbmFtZSBhbmQgZW1haWwsIGNsaWNrIFNpZ251cA=="
+                        },
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NDguMjIwWl0gW1NURVBdIFtSZWdpc3RlciBVc2VyXSBTdGVwIDg6IFZlcmlmeSBhY2NvdW50IGluZm9ybWF0aW9uIHBhZ2UgaXMgZGlzcGxheWVk"
+                        },
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NDguMzcyWl0gW1NURVBdIFtSZWdpc3RlciBVc2VyXSBTdGVwIDktMTI6IEZpbGwgYWNjb3VudCBkZXRhaWxzIGFuZCBhZGRyZXNzIGluZm9ybWF0aW9u"
+                        },
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NDkuOTM3Wl0gW1NURVBdIFtSZWdpc3RlciBVc2VyXSBTdGVwIDEzLTE0OiBWZXJpZnkgYWNjb3VudCBjcmVhdGVk"
+                        },
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NTAuMDQwWl0gW1NURVBdIFtSZWdpc3RlciBVc2VyXSBTdGVwIDE1LTE2OiBDbGljayBDb250aW51ZSBhbmQgdmVyaWZ5IHVzZXIgaXMgbG9nZ2VkIGlu"
+                        },
+                        {
+                          "name": "log-info",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NTAuNTk1Wl0gW0lORk9dIFtSZWdpc3RlciBVc2VyXSBUZXN0IENhc2UgMSBjb21wbGV0ZWQgc3VjY2Vzc2Z1bGx5"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "f7c3c90d0b1afd1c17a8-2627583390b82d3df569",
+              "file": "test-case-1-register-user.spec.ts",
+              "line": 9,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "test-case-2-logout-user.spec.ts",
+      "file": "test-case-2-logout-user.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Test Case 2: Logout User",
+          "file": "test-case-2-logout-user.spec.ts",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should successfully logout user @smoke @logout @success",
+              "ok": true,
+              "tags": [
+                "smoke",
+                "logout",
+                "success"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6741,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[2025-09-17T11:47:57.769Z] [STEP] [Logout User] Step 1-8: User is already logged in (from beforeEach)\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:47:57.826Z] [STEP] [Logout User] Step 9: Click Logout button\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:47:59.000Z] [STEP] [Logout User] Step 10: Verify user is navigated to login page\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:47:59.083Z] [INFO] [Logout User] Test Case 2 completed successfully\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-17T11:47:52.629Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NTcuNzY5Wl0gW1NURVBdIFtMb2dvdXQgVXNlcl0gU3RlcCAxLTg6IFVzZXIgaXMgYWxyZWFkeSBsb2dnZWQgaW4gKGZyb20gYmVmb3JlRWFjaCk="
+                        },
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NTcuODI2Wl0gW1NURVBdIFtMb2dvdXQgVXNlcl0gU3RlcCA5OiBDbGljayBMb2dvdXQgYnV0dG9u"
+                        },
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NTkuMDAwWl0gW1NURVBdIFtMb2dvdXQgVXNlcl0gU3RlcCAxMDogVmVyaWZ5IHVzZXIgaXMgbmF2aWdhdGVkIHRvIGxvZ2luIHBhZ2U="
+                        },
+                        {
+                          "name": "log-info",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NTkuMDgzWl0gW0lORk9dIFtMb2dvdXQgVXNlcl0gVGVzdCBDYXNlIDIgY29tcGxldGVkIHN1Y2Nlc3NmdWxseQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "074c88b1d07ea80d51f2-039c1031ec9dc78b44d9",
+              "file": "test-case-2-logout-user.spec.ts",
+              "line": 32,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "test-case-3-login-incorrect.spec.ts",
+      "file": "test-case-3-login-incorrect.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Test Case 3: Login User with Incorrect Credentials",
+          "file": "test-case-3-login-incorrect.spec.ts",
+          "line": 7,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should show error message for incorrect credentials @smoke @login @failure",
+              "ok": true,
+              "tags": [
+                "smoke",
+                "login",
+                "failure"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3628,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[2025-09-17T11:47:59.440Z] [STEP] [Login User with Incorrect Credentials] Step 1-3: Launch browser and verify home page\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:48:01.803Z] [STEP] [Login User with Incorrect Credentials] Step 4-5: Click Signup/Login and verify login section\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:48:02.296Z] [STEP] [Login User with Incorrect Credentials] Step 6-7: Enter incorrect credentials and attempt login\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:48:02.705Z] [STEP] [Login User with Incorrect Credentials] Step 8: Verify error message is displayed\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:48:02.805Z] [INFO] [Login User with Incorrect Credentials] Test Case 3 completed successfully\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-17T11:47:59.392Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NTkuNDQwWl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggSW5jb3JyZWN0IENyZWRlbnRpYWxzXSBTdGVwIDEtMzogTGF1bmNoIGJyb3dzZXIgYW5kIHZlcmlmeSBob21lIHBhZ2U="
+                        },
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MDEuODAzWl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggSW5jb3JyZWN0IENyZWRlbnRpYWxzXSBTdGVwIDQtNTogQ2xpY2sgU2lnbnVwL0xvZ2luIGFuZCB2ZXJpZnkgbG9naW4gc2VjdGlvbg=="
+                        },
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MDIuMjk2Wl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggSW5jb3JyZWN0IENyZWRlbnRpYWxzXSBTdGVwIDYtNzogRW50ZXIgaW5jb3JyZWN0IGNyZWRlbnRpYWxzIGFuZCBhdHRlbXB0IGxvZ2lu"
+                        },
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MDIuNzA1Wl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggSW5jb3JyZWN0IENyZWRlbnRpYWxzXSBTdGVwIDg6IFZlcmlmeSBlcnJvciBtZXNzYWdlIGlzIGRpc3BsYXllZA=="
+                        },
+                        {
+                          "name": "log-info",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MDIuODA1Wl0gW0lORk9dIFtMb2dpbiBVc2VyIHdpdGggSW5jb3JyZWN0IENyZWRlbnRpYWxzXSBUZXN0IENhc2UgMyBjb21wbGV0ZWQgc3VjY2Vzc2Z1bGx5"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "c9d6a32002db97b6bc7c-3df93ae8399704f48af5",
+              "file": "test-case-3-login-incorrect.spec.ts",
+              "line": 8,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "test-case-4-login-correct.spec.ts",
+      "file": "test-case-4-login-correct.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Test Case 4: Login User with Correct Credentials",
+          "file": "test-case-4-login-correct.spec.ts",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should successfully login with correct credentials @smoke @login @success",
+              "ok": true,
+              "tags": [
+                "smoke",
+                "login",
+                "success"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11212,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[2025-09-17T11:48:09.685Z] [STEP] [Login User with Correct Credentials] Step 1-3: Launch browser and verify home page\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:48:11.494Z] [STEP] [Login User with Correct Credentials] Step 4-5: Click Signup/Login and verify login section\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:48:11.966Z] [STEP] [Login User with Correct Credentials] Step 6-7: Enter correct credentials and login\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:48:12.803Z] [STEP] [Login User with Correct Credentials] Step 8: Verify user is logged in\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:48:12.974Z] [STEP] [Login User with Correct Credentials] Step 9: Delete account for cleanup\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:48:13.725Z] [STEP] [Login User with Correct Credentials] Step 10: Verify account deleted\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:48:13.827Z] [INFO] [Login User with Correct Credentials] Test Case 4 completed successfully\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-17T11:48:03.037Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MDkuNjg1Wl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggQ29ycmVjdCBDcmVkZW50aWFsc10gU3RlcCAxLTM6IExhdW5jaCBicm93c2VyIGFuZCB2ZXJpZnkgaG9tZSBwYWdl"
+                        },
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MTEuNDk0Wl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggQ29ycmVjdCBDcmVkZW50aWFsc10gU3RlcCA0LTU6IENsaWNrIFNpZ251cC9Mb2dpbiBhbmQgdmVyaWZ5IGxvZ2luIHNlY3Rpb24="
+                        },
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MTEuOTY2Wl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggQ29ycmVjdCBDcmVkZW50aWFsc10gU3RlcCA2LTc6IEVudGVyIGNvcnJlY3QgY3JlZGVudGlhbHMgYW5kIGxvZ2lu"
+                        },
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MTIuODAzWl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggQ29ycmVjdCBDcmVkZW50aWFsc10gU3RlcCA4OiBWZXJpZnkgdXNlciBpcyBsb2dnZWQgaW4="
+                        },
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MTIuOTc0Wl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggQ29ycmVjdCBDcmVkZW50aWFsc10gU3RlcCA5OiBEZWxldGUgYWNjb3VudCBmb3IgY2xlYW51cA=="
+                        },
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MTMuNzI1Wl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggQ29ycmVjdCBDcmVkZW50aWFsc10gU3RlcCAxMDogVmVyaWZ5IGFjY291bnQgZGVsZXRlZA=="
+                        },
+                        {
+                          "name": "log-info",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MTMuODI3Wl0gW0lORk9dIFtMb2dpbiBVc2VyIHdpdGggQ29ycmVjdCBDcmVkZW50aWFsc10gVGVzdCBDYXNlIDQgY29tcGxldGVkIHN1Y2Nlc3NmdWxseQ=="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "cc04e007b35f7fd26588-fdfee2f20c9ca4e5d6b7",
+              "file": "test-case-4-login-correct.spec.ts",
+              "line": 30,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "test-case-5-existing-email.spec.ts",
+      "file": "test-case-5-existing-email.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Test Case 5: Register User with Existing Email",
+          "file": "test-case-5-existing-email.spec.ts",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should show error when registering with existing email @smoke @registration @failure",
+              "ok": true,
+              "tags": [
+                "smoke",
+                "registration",
+                "failure"
+              ],
+              "tests": [
+                {
+                  "timeout": 90000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14076,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[2025-09-17T11:48:20.627Z] [STEP] [Register User with Existing Email] Step 1-3: Launch browser and verify home page\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:48:24.853Z] [STEP] [Register User with Existing Email] Step 4-5: Click Signup/Login and verify signup section\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:48:25.544Z] [STEP] [Register User with Existing Email] Step 6-7: Enter name and existing email, click Signup\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:48:25.942Z] [STEP] [Register User with Existing Email] Step 8: Verify error message for existing email\n"
+                        },
+                        {
+                          "text": "[2025-09-17T11:48:27.753Z] [INFO] [Register User with Existing Email] Test Case 5 completed successfully\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-17T11:48:14.268Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MjAuNjI3Wl0gW1NURVBdIFtSZWdpc3RlciBVc2VyIHdpdGggRXhpc3RpbmcgRW1haWxdIFN0ZXAgMS0zOiBMYXVuY2ggYnJvd3NlciBhbmQgdmVyaWZ5IGhvbWUgcGFnZQ=="
+                        },
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MjQuODUzWl0gW1NURVBdIFtSZWdpc3RlciBVc2VyIHdpdGggRXhpc3RpbmcgRW1haWxdIFN0ZXAgNC01OiBDbGljayBTaWdudXAvTG9naW4gYW5kIHZlcmlmeSBzaWdudXAgc2VjdGlvbg=="
+                        },
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MjUuNTQ0Wl0gW1NURVBdIFtSZWdpc3RlciBVc2VyIHdpdGggRXhpc3RpbmcgRW1haWxdIFN0ZXAgNi03OiBFbnRlciBuYW1lIGFuZCBleGlzdGluZyBlbWFpbCwgY2xpY2sgU2lnbnVw"
+                        },
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MjUuOTQyWl0gW1NURVBdIFtSZWdpc3RlciBVc2VyIHdpdGggRXhpc3RpbmcgRW1haWxdIFN0ZXAgODogVmVyaWZ5IGVycm9yIG1lc3NhZ2UgZm9yIGV4aXN0aW5nIGVtYWls"
+                        },
+                        {
+                          "name": "log-info",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MjcuNzUzWl0gW0lORk9dIFtSZWdpc3RlciBVc2VyIHdpdGggRXhpc3RpbmcgRW1haWxdIFRlc3QgQ2FzZSA1IGNvbXBsZXRlZCBzdWNjZXNzZnVsbHk="
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fa77b1cd662a5b91ed64-383d74742cf31efd4047",
+              "file": "test-case-5-existing-email.spec.ts",
+              "line": 28,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-09-17T11:47:39.709Z",
+    "duration": 48748.14,
+    "expected": 5,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

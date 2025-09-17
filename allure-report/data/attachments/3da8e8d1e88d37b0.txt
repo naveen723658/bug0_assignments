@@ -1,0 +1,1 @@
+[2025-09-17T11:47:57.826Z] [STEP] [Logout User] Step 9: Click Logout button

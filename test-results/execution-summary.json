@@ -1,0 +1,12 @@
+{
+  "timestamp": "2025-09-17T11:48:28.456Z",
+  "testRunId": 1758109708456,
+  "environment": "development",
+  "totalProjects": 1,
+  "artifactsGenerated": {
+    "screenshots": 0,
+    "videos": 0,
+    "networkLogs": 1,
+    "consoleLogs": 0
+  }
+}

@@ -1,0 +1,1 @@
+[2025-09-17T11:47:50.040Z] [STEP] [Register User] Step 15-16: Click Continue and verify user is logged in
