@@ -33,7 +33,7 @@ export class TestConfig implements ITestConfig {
     this.networkLogs = true;
     this.consoleLogs = true;
     this.scriptLogs = true;
-    this.screenRecording = false;
+    this.screenRecording = true;
     this.screenshots = true;
     this.parallelTesting = false;
     this.maxThreads = 1;

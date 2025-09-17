@@ -1,1 +1,0 @@
-[2025-09-17T11:48:24.853Z] [STEP] [Register User with Existing Email] Step 4-5: Click Signup/Login and verify signup section

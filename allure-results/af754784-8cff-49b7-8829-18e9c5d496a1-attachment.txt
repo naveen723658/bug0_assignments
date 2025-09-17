@@ -1,4 +1,0 @@
-[2025-09-17T11:47:57.769Z] [STEP] [Logout User] Step 1-8: User is already logged in (from beforeEach)
-[2025-09-17T11:47:57.826Z] [STEP] [Logout User] Step 9: Click Logout button
-[2025-09-17T11:47:59.000Z] [STEP] [Logout User] Step 10: Verify user is navigated to login page
-[2025-09-17T11:47:59.083Z] [INFO] [Logout User] Test Case 2 completed successfully

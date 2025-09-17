@@ -1,1 +1,0 @@
-[2025-09-17T11:47:48.372Z] [STEP] [Register User] Step 9-12: Fill account details and address information

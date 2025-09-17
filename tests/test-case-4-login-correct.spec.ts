@@ -7,6 +7,8 @@ import { logger } from '../utils/logger.util';
 
 test.describe('Test Case 4: Login User with Correct Credentials', () => {
   let userData: any;
+  const consoleLogs: string[] = [];
+
 
   // Setup: Create a user account first
   test.beforeEach(async ({ page }) => {
@@ -29,6 +31,12 @@ test.describe('Test Case 4: Login User with Correct Credentials', () => {
 
   test('should successfully login with correct credentials @smoke @login @success', async ({ page }) => {
     logger.setTestName('Login User with Correct Credentials');
+    
+    // Capture console messages during test execution
+    page.on('console', msg => {
+        const logMessage = `[${msg.type().toUpperCase()}] ${msg.text()}`;
+        consoleLogs.push(logMessage);
+    });
 
     const homePage = new HomePage(page);
     const loginPage = new LoginPage(page); 
@@ -56,6 +64,15 @@ test.describe('Test Case 4: Login User with Correct Credentials', () => {
       await signupPage.verifyAccountDeletedPage();
 
       logger.info('Test Case 4 completed successfully');
+
+      // console logs at the end (safe)
+      if (consoleLogs.length > 0) {
+          test.info().attach('console-logs', {
+              body: consoleLogs.join('\n'),
+              contentType: 'text/plain'
+          });
+      }
+
     } catch (error) {
         logger.error('Test Case 4 failed', error as Error);
         // Take screenshot on failure

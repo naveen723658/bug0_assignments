@@ -10,6 +10,13 @@ test.describe('Test Case 1: Register User', () => {
     test.setTimeout(120000);
     logger.setTestName('Register User');
 
+    const consoleLogs: string[] = [];
+    // Capture console messages during test execution
+    page.on('console', msg => {
+        const logMessage = `[${msg.type().toUpperCase()}] ${msg.text()}`;
+        consoleLogs.push(logMessage);
+    });
+
     const homePage = new HomePage(page);
     const loginPage = new LoginPage(page);
     const signupPage = new SignupPage(page);
@@ -39,7 +46,22 @@ test.describe('Test Case 1: Register User', () => {
         await signupPage.clickContinueButton();
         await homePage.verifyUserIsLoggedIn(userData.name);
 
+        logger.step('Step 17: Delete account');
+        await homePage.clickDeleteAccountLink();
+
+        logger.step('Step 18: Verify account deleted');
+        await signupPage.verifyAccountDeletedPage();
+        await signupPage.clickContinueButton();
+
         logger.info('Test Case 1 completed successfully');
+
+        // console logs at the end (safe)
+        if (consoleLogs.length > 0) {
+            test.info().attach('console-logs', {
+                body: consoleLogs.join('\n'),
+                contentType: 'text/plain'
+            });
+        }
     } catch (error) {
         // Enable console and network logging for this test
         logger.error('Test Case 1 failed', error as Error);

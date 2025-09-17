@@ -1,1 +1,0 @@
-[2025-09-17T11:47:50.595Z] [INFO] [Register User] Test Case 1 completed successfully

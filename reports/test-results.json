@@ -107,78 +107,109 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 8365,
+                      "duration": 13818,
                       "errors": [],
                       "stdout": [
                         {
-                          "text": "[2025-09-17T11:47:44.316Z] [STEP] [Register User] Step 1-3: Launch browser and navigate to home page\n"
+                          "text": "[2025-09-17T13:50:20.881Z] [STEP] [Register User] Step 1-3: Launch browser and navigate to home page\n"
                         },
                         {
-                          "text": "[2025-09-17T11:47:47.314Z] [STEP] [Register User] Step 4-5: Click Signup/Login button and verify signup section\n"
+                          "text": "[2025-09-17T13:50:26.719Z] [STEP] [Register User] Step 4-5: Click Signup/Login button and verify signup section\n"
                         },
                         {
-                          "text": "[2025-09-17T11:47:47.797Z] [STEP] [Register User] Step 6-7: Enter name and email, click Signup\n"
+                          "text": "[2025-09-17T13:50:27.487Z] [STEP] [Register User] Step 6-7: Enter name and email, click Signup\n"
                         },
                         {
-                          "text": "[2025-09-17T11:47:48.220Z] [STEP] [Register User] Step 8: Verify account information page is displayed\n"
+                          "text": "[2025-09-17T13:50:27.953Z] [STEP] [Register User] Step 8: Verify account information page is displayed\n"
                         },
                         {
-                          "text": "[2025-09-17T11:47:48.372Z] [STEP] [Register User] Step 9-12: Fill account details and address information\n"
+                          "text": "[2025-09-17T13:50:28.303Z] [STEP] [Register User] Step 9-12: Fill account details and address information\n"
                         },
                         {
-                          "text": "[2025-09-17T11:47:49.937Z] [STEP] [Register User] Step 13-14: Verify account created\n"
+                          "text": "[2025-09-17T13:50:29.796Z] [STEP] [Register User] Step 13-14: Verify account created\n"
                         },
                         {
-                          "text": "[2025-09-17T11:47:50.040Z] [STEP] [Register User] Step 15-16: Click Continue and verify user is logged in\n"
+                          "text": "[2025-09-17T13:50:29.929Z] [STEP] [Register User] Step 15-16: Click Continue and verify user is logged in\n"
                         },
                         {
-                          "text": "[2025-09-17T11:47:50.595Z] [INFO] [Register User] Test Case 1 completed successfully\n"
+                          "text": "[2025-09-17T13:50:30.811Z] [STEP] [Register User] Step 17: Delete account\n"
+                        },
+                        {
+                          "text": "[2025-09-17T13:50:33.023Z] [STEP] [Register User] Step 18: Verify account deleted\n"
+                        },
+                        {
+                          "text": "[2025-09-17T13:50:33.647Z] [INFO] [Register User] Test Case 1 completed successfully\n"
                         }
                       ],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2025-09-17T11:47:44.141Z",
+                      "startTime": "2025-09-17T13:50:20.592Z",
                       "annotations": [],
                       "attachments": [
                         {
                           "name": "test-step",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NDQuMzE2Wl0gW1NURVBdIFtSZWdpc3RlciBVc2VyXSBTdGVwIDEtMzogTGF1bmNoIGJyb3dzZXIgYW5kIG5hdmlnYXRlIHRvIGhvbWUgcGFnZQ=="
+                          "body": "WzIwMjUtMDktMTdUMTM6NTA6MjAuODgxWl0gW1NURVBdIFtSZWdpc3RlciBVc2VyXSBTdGVwIDEtMzogTGF1bmNoIGJyb3dzZXIgYW5kIG5hdmlnYXRlIHRvIGhvbWUgcGFnZQ=="
                         },
                         {
                           "name": "test-step",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NDcuMzE0Wl0gW1NURVBdIFtSZWdpc3RlciBVc2VyXSBTdGVwIDQtNTogQ2xpY2sgU2lnbnVwL0xvZ2luIGJ1dHRvbiBhbmQgdmVyaWZ5IHNpZ251cCBzZWN0aW9u"
+                          "body": "WzIwMjUtMDktMTdUMTM6NTA6MjYuNzE5Wl0gW1NURVBdIFtSZWdpc3RlciBVc2VyXSBTdGVwIDQtNTogQ2xpY2sgU2lnbnVwL0xvZ2luIGJ1dHRvbiBhbmQgdmVyaWZ5IHNpZ251cCBzZWN0aW9u"
                         },
                         {
                           "name": "test-step",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NDcuNzk3Wl0gW1NURVBdIFtSZWdpc3RlciBVc2VyXSBTdGVwIDYtNzogRW50ZXIgbmFtZSBhbmQgZW1haWwsIGNsaWNrIFNpZ251cA=="
+                          "body": "WzIwMjUtMDktMTdUMTM6NTA6MjcuNDg3Wl0gW1NURVBdIFtSZWdpc3RlciBVc2VyXSBTdGVwIDYtNzogRW50ZXIgbmFtZSBhbmQgZW1haWwsIGNsaWNrIFNpZ251cA=="
                         },
                         {
                           "name": "test-step",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NDguMjIwWl0gW1NURVBdIFtSZWdpc3RlciBVc2VyXSBTdGVwIDg6IFZlcmlmeSBhY2NvdW50IGluZm9ybWF0aW9uIHBhZ2UgaXMgZGlzcGxheWVk"
+                          "body": "WzIwMjUtMDktMTdUMTM6NTA6MjcuOTUzWl0gW1NURVBdIFtSZWdpc3RlciBVc2VyXSBTdGVwIDg6IFZlcmlmeSBhY2NvdW50IGluZm9ybWF0aW9uIHBhZ2UgaXMgZGlzcGxheWVk"
                         },
                         {
                           "name": "test-step",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NDguMzcyWl0gW1NURVBdIFtSZWdpc3RlciBVc2VyXSBTdGVwIDktMTI6IEZpbGwgYWNjb3VudCBkZXRhaWxzIGFuZCBhZGRyZXNzIGluZm9ybWF0aW9u"
+                          "body": "WzIwMjUtMDktMTdUMTM6NTA6MjguMzAzWl0gW1NURVBdIFtSZWdpc3RlciBVc2VyXSBTdGVwIDktMTI6IEZpbGwgYWNjb3VudCBkZXRhaWxzIGFuZCBhZGRyZXNzIGluZm9ybWF0aW9u"
                         },
                         {
                           "name": "test-step",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NDkuOTM3Wl0gW1NURVBdIFtSZWdpc3RlciBVc2VyXSBTdGVwIDEzLTE0OiBWZXJpZnkgYWNjb3VudCBjcmVhdGVk"
+                          "body": "WzIwMjUtMDktMTdUMTM6NTA6MjkuNzk2Wl0gW1NURVBdIFtSZWdpc3RlciBVc2VyXSBTdGVwIDEzLTE0OiBWZXJpZnkgYWNjb3VudCBjcmVhdGVk"
                         },
                         {
                           "name": "test-step",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NTAuMDQwWl0gW1NURVBdIFtSZWdpc3RlciBVc2VyXSBTdGVwIDE1LTE2OiBDbGljayBDb250aW51ZSBhbmQgdmVyaWZ5IHVzZXIgaXMgbG9nZ2VkIGlu"
+                          "body": "WzIwMjUtMDktMTdUMTM6NTA6MjkuOTI5Wl0gW1NURVBdIFtSZWdpc3RlciBVc2VyXSBTdGVwIDE1LTE2OiBDbGljayBDb250aW51ZSBhbmQgdmVyaWZ5IHVzZXIgaXMgbG9nZ2VkIGlu"
+                        },
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTM6NTA6MzAuODExWl0gW1NURVBdIFtSZWdpc3RlciBVc2VyXSBTdGVwIDE3OiBEZWxldGUgYWNjb3VudA=="
+                        },
+                        {
+                          "name": "test-step",
+                          "contentType": "text/plain",
+                          "body": "WzIwMjUtMDktMTdUMTM6NTA6MzMuMDIzWl0gW1NURVBdIFtSZWdpc3RlciBVc2VyXSBTdGVwIDE4OiBWZXJpZnkgYWNjb3VudCBkZWxldGVk"
                         },
                         {
                           "name": "log-info",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NTAuNTk1Wl0gW0lORk9dIFtSZWdpc3RlciBVc2VyXSBUZXN0IENhc2UgMSBjb21wbGV0ZWQgc3VjY2Vzc2Z1bGx5"
+                          "body": "WzIwMjUtMDktMTdUMTM6NTA6MzMuNjQ3Wl0gW0lORk9dIFtSZWdpc3RlciBVc2VyXSBUZXN0IENhc2UgMSBjb21wbGV0ZWQgc3VjY2Vzc2Z1bGx5"
+                        },
+                        {
+                          "name": "console-logs",
+                          "contentType": "text/plain",
+                          "body": "W0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tLycgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PVJvYm90bzo0MDAsMzAwLDQwMGl0YWxpYyw1MDAsNzAwLDEwMCcuIFRoaXMgcmVxdWVzdCBoYXMgYmVlbiBibG9ja2VkOyB0aGUgY29udGVudCBtdXN0IGJlIHNlcnZlZCBvdmVyIEhUVFBTLgpbRVJST1JdIE1peGVkIENvbnRlbnQ6IFRoZSBwYWdlIGF0ICdodHRwczovL2F1dG9tYXRpb25leGVyY2lzZS5jb20vJyB3YXMgbG9hZGVkIG92ZXIgSFRUUFMsIGJ1dCByZXF1ZXN0ZWQgYW4gaW5zZWN1cmUgc3R5bGVzaGVldCAnaHR0cDovL2ZvbnRzLmdvb2dsZWFwaXMuY29tL2Nzcz9mYW1pbHk9T3BlbitTYW5zOjQwMCw4MDAsMzAwLDYwMCw3MDAnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4KW0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tLycgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PUFiZWwnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4KW0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tL2xvZ2luJyB3YXMgbG9hZGVkIG92ZXIgSFRUUFMsIGJ1dCByZXF1ZXN0ZWQgYW4gaW5zZWN1cmUgc3R5bGVzaGVldCAnaHR0cDovL2ZvbnRzLmdvb2dsZWFwaXMuY29tL2Nzcz9mYW1pbHk9Um9ib3RvOjQwMCwzMDAsNDAwaXRhbGljLDUwMCw3MDAsMTAwJy4gVGhpcyByZXF1ZXN0IGhhcyBiZWVuIGJsb2NrZWQ7IHRoZSBjb250ZW50IG11c3QgYmUgc2VydmVkIG92ZXIgSFRUUFMuCltFUlJPUl0gTWl4ZWQgQ29udGVudDogVGhlIHBhZ2UgYXQgJ2h0dHBzOi8vYXV0b21hdGlvbmV4ZXJjaXNlLmNvbS9sb2dpbicgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PU9wZW4rU2Fuczo0MDAsODAwLDMwMCw2MDAsNzAwJy4gVGhpcyByZXF1ZXN0IGhhcyBiZWVuIGJsb2NrZWQ7IHRoZSBjb250ZW50IG11c3QgYmUgc2VydmVkIG92ZXIgSFRUUFMuCltFUlJPUl0gTWl4ZWQgQ29udGVudDogVGhlIHBhZ2UgYXQgJ2h0dHBzOi8vYXV0b21hdGlvbmV4ZXJjaXNlLmNvbS9sb2dpbicgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PUFiZWwnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4KW0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tL3NpZ251cCcgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PVJvYm90bzo0MDAsMzAwLDQwMGl0YWxpYyw1MDAsNzAwLDEwMCcuIFRoaXMgcmVxdWVzdCBoYXMgYmVlbiBibG9ja2VkOyB0aGUgY29udGVudCBtdXN0IGJlIHNlcnZlZCBvdmVyIEhUVFBTLgpbRVJST1JdIE1peGVkIENvbnRlbnQ6IFRoZSBwYWdlIGF0ICdodHRwczovL2F1dG9tYXRpb25leGVyY2lzZS5jb20vc2lnbnVwJyB3YXMgbG9hZGVkIG92ZXIgSFRUUFMsIGJ1dCByZXF1ZXN0ZWQgYW4gaW5zZWN1cmUgc3R5bGVzaGVldCAnaHR0cDovL2ZvbnRzLmdvb2dsZWFwaXMuY29tL2Nzcz9mYW1pbHk9T3BlbitTYW5zOjQwMCw4MDAsMzAwLDYwMCw3MDAnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4KW0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tL3NpZ251cCcgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PUFiZWwnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4KW0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tL2FjY291bnRfY3JlYXRlZCcgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PVJvYm90bzo0MDAsMzAwLDQwMGl0YWxpYyw1MDAsNzAwLDEwMCcuIFRoaXMgcmVxdWVzdCBoYXMgYmVlbiBibG9ja2VkOyB0aGUgY29udGVudCBtdXN0IGJlIHNlcnZlZCBvdmVyIEhUVFBTLgpbRVJST1JdIE1peGVkIENvbnRlbnQ6IFRoZSBwYWdlIGF0ICdodHRwczovL2F1dG9tYXRpb25leGVyY2lzZS5jb20vYWNjb3VudF9jcmVhdGVkJyB3YXMgbG9hZGVkIG92ZXIgSFRUUFMsIGJ1dCByZXF1ZXN0ZWQgYW4gaW5zZWN1cmUgc3R5bGVzaGVldCAnaHR0cDovL2ZvbnRzLmdvb2dsZWFwaXMuY29tL2Nzcz9mYW1pbHk9T3BlbitTYW5zOjQwMCw4MDAsMzAwLDYwMCw3MDAnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4KW0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tL2FjY291bnRfY3JlYXRlZCcgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PUFiZWwnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4KW0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tLycgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PVJvYm90bzo0MDAsMzAwLDQwMGl0YWxpYyw1MDAsNzAwLDEwMCcuIFRoaXMgcmVxdWVzdCBoYXMgYmVlbiBibG9ja2VkOyB0aGUgY29udGVudCBtdXN0IGJlIHNlcnZlZCBvdmVyIEhUVFBTLgpbRVJST1JdIE1peGVkIENvbnRlbnQ6IFRoZSBwYWdlIGF0ICdodHRwczovL2F1dG9tYXRpb25leGVyY2lzZS5jb20vJyB3YXMgbG9hZGVkIG92ZXIgSFRUUFMsIGJ1dCByZXF1ZXN0ZWQgYW4gaW5zZWN1cmUgc3R5bGVzaGVldCAnaHR0cDovL2ZvbnRzLmdvb2dsZWFwaXMuY29tL2Nzcz9mYW1pbHk9T3BlbitTYW5zOjQwMCw4MDAsMzAwLDYwMCw3MDAnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4KW0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tLycgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PUFiZWwnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4KW0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tL2RlbGV0ZV9hY2NvdW50JyB3YXMgbG9hZGVkIG92ZXIgSFRUUFMsIGJ1dCByZXF1ZXN0ZWQgYW4gaW5zZWN1cmUgc3R5bGVzaGVldCAnaHR0cDovL2ZvbnRzLmdvb2dsZWFwaXMuY29tL2Nzcz9mYW1pbHk9Um9ib3RvOjQwMCwzMDAsNDAwaXRhbGljLDUwMCw3MDAsMTAwJy4gVGhpcyByZXF1ZXN0IGhhcyBiZWVuIGJsb2NrZWQ7IHRoZSBjb250ZW50IG11c3QgYmUgc2VydmVkIG92ZXIgSFRUUFMuCltFUlJPUl0gTWl4ZWQgQ29udGVudDogVGhlIHBhZ2UgYXQgJ2h0dHBzOi8vYXV0b21hdGlvbmV4ZXJjaXNlLmNvbS9kZWxldGVfYWNjb3VudCcgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PU9wZW4rU2Fuczo0MDAsODAwLDMwMCw2MDAsNzAwJy4gVGhpcyByZXF1ZXN0IGhhcyBiZWVuIGJsb2NrZWQ7IHRoZSBjb250ZW50IG11c3QgYmUgc2VydmVkIG92ZXIgSFRUUFMuCltFUlJPUl0gTWl4ZWQgQ29udGVudDogVGhlIHBhZ2UgYXQgJ2h0dHBzOi8vYXV0b21hdGlvbmV4ZXJjaXNlLmNvbS9kZWxldGVfYWNjb3VudCcgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PUFiZWwnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4KW0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tLycgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PVJvYm90bzo0MDAsMzAwLDQwMGl0YWxpYyw1MDAsNzAwLDEwMCcuIFRoaXMgcmVxdWVzdCBoYXMgYmVlbiBibG9ja2VkOyB0aGUgY29udGVudCBtdXN0IGJlIHNlcnZlZCBvdmVyIEhUVFBTLgpbRVJST1JdIE1peGVkIENvbnRlbnQ6IFRoZSBwYWdlIGF0ICdodHRwczovL2F1dG9tYXRpb25leGVyY2lzZS5jb20vJyB3YXMgbG9hZGVkIG92ZXIgSFRUUFMsIGJ1dCByZXF1ZXN0ZWQgYW4gaW5zZWN1cmUgc3R5bGVzaGVldCAnaHR0cDovL2ZvbnRzLmdvb2dsZWFwaXMuY29tL2Nzcz9mYW1pbHk9T3BlbitTYW5zOjQwMCw4MDAsMzAwLDYwMCw3MDAnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4KW0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tLycgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PUFiZWwnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4="
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/naveen/workspace/assignments/test-results/artifacts/test-case-1-register-user--9f8de--smoke-registration-success-chromium/test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/naveen/workspace/assignments/test-results/artifacts/test-case-1-register-user--9f8de--smoke-registration-success-chromium/video.webm"
                         }
                       ]
                     }
@@ -210,7 +241,7 @@
           "specs": [
             {
               "title": "should successfully logout user @smoke @logout @success",
-              "ok": true,
+              "ok": false,
               "tags": [
                 "smoke",
                 "logout",
@@ -218,7 +249,7 @@
               ],
               "tests": [
                 {
-                  "timeout": 90000,
+                  "timeout": 120000,
                   "annotations": [],
                   "expectedStatus": "passed",
                   "projectId": "chromium",
@@ -227,57 +258,71 @@
                     {
                       "workerIndex": 0,
                       "parallelIndex": 0,
-                      "status": "passed",
-                      "duration": 6741,
-                      "errors": [],
-                      "stdout": [
+                      "status": "timedOut",
+                      "duration": 129593,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 120000ms exceeded while running \"beforeEach\" hook.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 120000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n    at /home/naveen/workspace/assignments/tests/test-case-2-logout-user.spec.ts:13:8",
+                        "location": {
+                          "file": "/home/naveen/workspace/assignments/tests/test-case-2-logout-user.spec.ts",
+                          "column": 8,
+                          "line": 13
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 11 |\u001b[39m   \n \u001b[90m 12 |\u001b[39m   \u001b[90m// Setup: Create and login a user first\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 13 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 14 |\u001b[39m     test\u001b[33m.\u001b[39msetTimeout(\u001b[35m120000\u001b[39m)\u001b[33m;\u001b[39m \u001b[90m// 2 minutes\u001b[39m\n \u001b[90m 15 |\u001b[39m\n \u001b[90m 16 |\u001b[39m     userData \u001b[33m=\u001b[39m testDataManager\u001b[33m.\u001b[39mgetUniqueUserData()\u001b[33m;\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
                         {
-                          "text": "[2025-09-17T11:47:57.769Z] [STEP] [Logout User] Step 1-8: User is already logged in (from beforeEach)\n"
+                          "location": {
+                            "file": "/home/naveen/workspace/assignments/tests/test-case-2-logout-user.spec.ts",
+                            "column": 8,
+                            "line": 13
+                          },
+                          "message": "\u001b[31mTest timeout of 120000ms exceeded while running \"beforeEach\" hook.\u001b[39m\n\n\u001b[0m \u001b[90m 11 |\u001b[39m   \n \u001b[90m 12 |\u001b[39m   \u001b[90m// Setup: Create and login a user first\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 13 |\u001b[39m   test\u001b[33m.\u001b[39mbeforeEach(\u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m    |\u001b[39m        \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 14 |\u001b[39m     test\u001b[33m.\u001b[39msetTimeout(\u001b[35m120000\u001b[39m)\u001b[33m;\u001b[39m \u001b[90m// 2 minutes\u001b[39m\n \u001b[90m 15 |\u001b[39m\n \u001b[90m 16 |\u001b[39m     userData \u001b[33m=\u001b[39m testDataManager\u001b[33m.\u001b[39mgetUniqueUserData()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at /home/naveen/workspace/assignments/tests/test-case-2-logout-user.spec.ts:13:8\u001b[22m"
                         },
                         {
-                          "text": "[2025-09-17T11:47:57.826Z] [STEP] [Logout User] Step 9: Click Logout button\n"
-                        },
-                        {
-                          "text": "[2025-09-17T11:47:59.000Z] [STEP] [Logout User] Step 10: Verify user is navigated to login page\n"
-                        },
-                        {
-                          "text": "[2025-09-17T11:47:59.083Z] [INFO] [Logout User] Test Case 2 completed successfully\n"
+                          "location": {
+                            "file": "/home/naveen/workspace/assignments/pages/base.page.ts",
+                            "column": 19,
+                            "line": 56
+                          },
+                          "message": "Error: locator.waitFor: Test timeout of 120000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('a[data-qa=\"continue-button\"]') to be visible\u001b[22m\n\n\n\u001b[90m   at \u001b[39m../pages/base.page.ts:56\n\n\u001b[0m \u001b[90m 54 |\u001b[39m   \u001b[36masync\u001b[39m clickElement(locator\u001b[33m:\u001b[39m string)\u001b[33m:\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m<\u001b[39m\u001b[36mvoid\u001b[39m\u001b[33m>\u001b[39m {\n \u001b[90m 55 |\u001b[39m     \u001b[36mconst\u001b[39m element \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(locator)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 56 |\u001b[39m     \u001b[36mawait\u001b[39m element\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 57 |\u001b[39m     \u001b[36mawait\u001b[39m element\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 58 |\u001b[39m   }\n \u001b[90m 59 |\u001b[39m\u001b[0m\n\u001b[2m    at SignupPage.clickElement (/home/naveen/workspace/assignments/pages/base.page.ts:56:19)\u001b[22m\n\u001b[2m    at SignupPage.clickContinueButton (/home/naveen/workspace/assignments/pages/signup.page.ts:99:16)\u001b[22m\n\u001b[2m    at /home/naveen/workspace/assignments/tests/test-case-2-logout-user.spec.ts:27:22\u001b[22m"
                         }
                       ],
+                      "stdout": [],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2025-09-17T11:47:52.629Z",
+                      "startTime": "2025-09-17T13:50:34.598Z",
                       "annotations": [],
                       "attachments": [
                         {
-                          "name": "test-step",
-                          "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NTcuNzY5Wl0gW1NURVBdIFtMb2dvdXQgVXNlcl0gU3RlcCAxLTg6IFVzZXIgaXMgYWxyZWFkeSBsb2dnZWQgaW4gKGZyb20gYmVmb3JlRWFjaCk="
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/naveen/workspace/assignments/test-results/artifacts/test-case-2-logout-user-Te-53f53-t-user-smoke-logout-success-chromium/test-failed-1.png"
                         },
                         {
-                          "name": "test-step",
-                          "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NTcuODI2Wl0gW1NURVBdIFtMb2dvdXQgVXNlcl0gU3RlcCA5OiBDbGljayBMb2dvdXQgYnV0dG9u"
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/naveen/workspace/assignments/test-results/artifacts/test-case-2-logout-user-Te-53f53-t-user-smoke-logout-success-chromium/video.webm"
                         },
                         {
-                          "name": "test-step",
-                          "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NTkuMDAwWl0gW1NURVBdIFtMb2dvdXQgVXNlcl0gU3RlcCAxMDogVmVyaWZ5IHVzZXIgaXMgbmF2aWdhdGVkIHRvIGxvZ2luIHBhZ2U="
-                        },
-                        {
-                          "name": "log-info",
-                          "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NTkuMDgzWl0gW0lORk9dIFtMb2dvdXQgVXNlcl0gVGVzdCBDYXNlIDIgY29tcGxldGVkIHN1Y2Nlc3NmdWxseQ=="
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/naveen/workspace/assignments/test-results/artifacts/test-case-2-logout-user-Te-53f53-t-user-smoke-logout-success-chromium/error-context.md"
                         }
-                      ]
+                      ],
+                      "errorLocation": {
+                        "file": "/home/naveen/workspace/assignments/tests/test-case-2-logout-user.spec.ts",
+                        "column": 8,
+                        "line": 13
+                      }
                     }
                   ],
-                  "status": "expected"
+                  "status": "unexpected"
                 }
               ],
               "id": "074c88b1d07ea80d51f2-039c1031ec9dc78b44d9",
               "file": "test-case-2-logout-user.spec.ts",
-              "line": 32,
+              "line": 33,
               "column": 7
             }
           ]
@@ -314,57 +359,72 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 0,
+                      "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 3628,
+                      "duration": 7760,
                       "errors": [],
                       "stdout": [
                         {
-                          "text": "[2025-09-17T11:47:59.440Z] [STEP] [Login User with Incorrect Credentials] Step 1-3: Launch browser and verify home page\n"
+                          "text": "[2025-09-17T13:52:45.485Z] [STEP] [Login User with Incorrect Credentials] Step 1-3: Launch browser and verify home page\n"
                         },
                         {
-                          "text": "[2025-09-17T11:48:01.803Z] [STEP] [Login User with Incorrect Credentials] Step 4-5: Click Signup/Login and verify login section\n"
+                          "text": "[2025-09-17T13:52:51.041Z] [STEP] [Login User with Incorrect Credentials] Step 4-5: Click Signup/Login and verify login section\n"
                         },
                         {
-                          "text": "[2025-09-17T11:48:02.296Z] [STEP] [Login User with Incorrect Credentials] Step 6-7: Enter incorrect credentials and attempt login\n"
+                          "text": "[2025-09-17T13:52:51.745Z] [STEP] [Login User with Incorrect Credentials] Step 6-7: Enter incorrect credentials and attempt login\n"
                         },
                         {
-                          "text": "[2025-09-17T11:48:02.705Z] [STEP] [Login User with Incorrect Credentials] Step 8: Verify error message is displayed\n"
+                          "text": "[2025-09-17T13:52:52.243Z] [STEP] [Login User with Incorrect Credentials] Step 8: Verify error message is displayed\n"
                         },
                         {
-                          "text": "[2025-09-17T11:48:02.805Z] [INFO] [Login User with Incorrect Credentials] Test Case 3 completed successfully\n"
+                          "text": "[2025-09-17T13:52:52.538Z] [INFO] [Login User with Incorrect Credentials] Test Case 3 completed successfully\n"
                         }
                       ],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2025-09-17T11:47:59.392Z",
+                      "startTime": "2025-09-17T13:52:45.243Z",
                       "annotations": [],
                       "attachments": [
                         {
                           "name": "test-step",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDc6NTkuNDQwWl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggSW5jb3JyZWN0IENyZWRlbnRpYWxzXSBTdGVwIDEtMzogTGF1bmNoIGJyb3dzZXIgYW5kIHZlcmlmeSBob21lIHBhZ2U="
+                          "body": "WzIwMjUtMDktMTdUMTM6NTI6NDUuNDg1Wl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggSW5jb3JyZWN0IENyZWRlbnRpYWxzXSBTdGVwIDEtMzogTGF1bmNoIGJyb3dzZXIgYW5kIHZlcmlmeSBob21lIHBhZ2U="
                         },
                         {
                           "name": "test-step",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MDEuODAzWl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggSW5jb3JyZWN0IENyZWRlbnRpYWxzXSBTdGVwIDQtNTogQ2xpY2sgU2lnbnVwL0xvZ2luIGFuZCB2ZXJpZnkgbG9naW4gc2VjdGlvbg=="
+                          "body": "WzIwMjUtMDktMTdUMTM6NTI6NTEuMDQxWl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggSW5jb3JyZWN0IENyZWRlbnRpYWxzXSBTdGVwIDQtNTogQ2xpY2sgU2lnbnVwL0xvZ2luIGFuZCB2ZXJpZnkgbG9naW4gc2VjdGlvbg=="
                         },
                         {
                           "name": "test-step",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MDIuMjk2Wl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggSW5jb3JyZWN0IENyZWRlbnRpYWxzXSBTdGVwIDYtNzogRW50ZXIgaW5jb3JyZWN0IGNyZWRlbnRpYWxzIGFuZCBhdHRlbXB0IGxvZ2lu"
+                          "body": "WzIwMjUtMDktMTdUMTM6NTI6NTEuNzQ1Wl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggSW5jb3JyZWN0IENyZWRlbnRpYWxzXSBTdGVwIDYtNzogRW50ZXIgaW5jb3JyZWN0IGNyZWRlbnRpYWxzIGFuZCBhdHRlbXB0IGxvZ2lu"
                         },
                         {
                           "name": "test-step",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MDIuNzA1Wl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggSW5jb3JyZWN0IENyZWRlbnRpYWxzXSBTdGVwIDg6IFZlcmlmeSBlcnJvciBtZXNzYWdlIGlzIGRpc3BsYXllZA=="
+                          "body": "WzIwMjUtMDktMTdUMTM6NTI6NTIuMjQzWl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggSW5jb3JyZWN0IENyZWRlbnRpYWxzXSBTdGVwIDg6IFZlcmlmeSBlcnJvciBtZXNzYWdlIGlzIGRpc3BsYXllZA=="
                         },
                         {
                           "name": "log-info",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MDIuODA1Wl0gW0lORk9dIFtMb2dpbiBVc2VyIHdpdGggSW5jb3JyZWN0IENyZWRlbnRpYWxzXSBUZXN0IENhc2UgMyBjb21wbGV0ZWQgc3VjY2Vzc2Z1bGx5"
+                          "body": "WzIwMjUtMDktMTdUMTM6NTI6NTIuNTM4Wl0gW0lORk9dIFtMb2dpbiBVc2VyIHdpdGggSW5jb3JyZWN0IENyZWRlbnRpYWxzXSBUZXN0IENhc2UgMyBjb21wbGV0ZWQgc3VjY2Vzc2Z1bGx5"
+                        },
+                        {
+                          "name": "console-logs",
+                          "contentType": "text/plain",
+                          "body": "W0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tLycgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PVJvYm90bzo0MDAsMzAwLDQwMGl0YWxpYyw1MDAsNzAwLDEwMCcuIFRoaXMgcmVxdWVzdCBoYXMgYmVlbiBibG9ja2VkOyB0aGUgY29udGVudCBtdXN0IGJlIHNlcnZlZCBvdmVyIEhUVFBTLgpbRVJST1JdIE1peGVkIENvbnRlbnQ6IFRoZSBwYWdlIGF0ICdodHRwczovL2F1dG9tYXRpb25leGVyY2lzZS5jb20vJyB3YXMgbG9hZGVkIG92ZXIgSFRUUFMsIGJ1dCByZXF1ZXN0ZWQgYW4gaW5zZWN1cmUgc3R5bGVzaGVldCAnaHR0cDovL2ZvbnRzLmdvb2dsZWFwaXMuY29tL2Nzcz9mYW1pbHk9T3BlbitTYW5zOjQwMCw4MDAsMzAwLDYwMCw3MDAnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4KW0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tLycgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PUFiZWwnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4KW1dBUk5JTkddIFtHcm91cE1hcmtlck5vdFNldChjcmJ1Zy5jb20vMjQyOTk5KSE6QTA1MDJBMDA2QzIxMDAwMF1BdXRvbWF0aWMgZmFsbGJhY2sgdG8gc29mdHdhcmUgV2ViR0wgaGFzIGJlZW4gZGVwcmVjYXRlZC4gUGxlYXNlIHVzZSB0aGUgLS1lbmFibGUtdW5zYWZlLXN3aWZ0c2hhZGVyIChhYm91dDpmbGFncyNlbmFibGUtdW5zYWZlLXN3aWZ0c2hhZGVyKSBmbGFnIHRvIG9wdCBpbiB0byBsb3dlciBzZWN1cml0eSBndWFyYW50ZWVzIGZvciB0cnVzdGVkIGNvbnRlbnQuCltXQVJOSU5HXSBbR3JvdXBNYXJrZXJOb3RTZXQoY3JidWcuY29tLzI0Mjk5OSkhOkEwRjAyOTAwNkMyMTAwMDBdQXV0b21hdGljIGZhbGxiYWNrIHRvIHNvZnR3YXJlIFdlYkdMIGhhcyBiZWVuIGRlcHJlY2F0ZWQuIFBsZWFzZSB1c2UgdGhlIC0tZW5hYmxlLXVuc2FmZS1zd2lmdHNoYWRlciAoYWJvdXQ6ZmxhZ3MjZW5hYmxlLXVuc2FmZS1zd2lmdHNoYWRlcikgZmxhZyB0byBvcHQgaW4gdG8gbG93ZXIgc2VjdXJpdHkgZ3VhcmFudGVlcyBmb3IgdHJ1c3RlZCBjb250ZW50LgpbV0FSTklOR10gW0dyb3VwTWFya2VyTm90U2V0KGNyYnVnLmNvbS8yNDI5OTkpITpBMDAwODQwMTZDMjEwMDAwXUF1dG9tYXRpYyBmYWxsYmFjayB0byBzb2Z0d2FyZSBXZWJHTCBoYXMgYmVlbiBkZXByZWNhdGVkLiBQbGVhc2UgdXNlIHRoZSAtLWVuYWJsZS11bnNhZmUtc3dpZnRzaGFkZXIgKGFib3V0OmZsYWdzI2VuYWJsZS11bnNhZmUtc3dpZnRzaGFkZXIpIGZsYWcgdG8gb3B0IGluIHRvIGxvd2VyIHNlY3VyaXR5IGd1YXJhbnRlZXMgZm9yIHRydXN0ZWQgY29udGVudC4KW0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tL2xvZ2luJyB3YXMgbG9hZGVkIG92ZXIgSFRUUFMsIGJ1dCByZXF1ZXN0ZWQgYW4gaW5zZWN1cmUgc3R5bGVzaGVldCAnaHR0cDovL2ZvbnRzLmdvb2dsZWFwaXMuY29tL2Nzcz9mYW1pbHk9Um9ib3RvOjQwMCwzMDAsNDAwaXRhbGljLDUwMCw3MDAsMTAwJy4gVGhpcyByZXF1ZXN0IGhhcyBiZWVuIGJsb2NrZWQ7IHRoZSBjb250ZW50IG11c3QgYmUgc2VydmVkIG92ZXIgSFRUUFMuCltFUlJPUl0gTWl4ZWQgQ29udGVudDogVGhlIHBhZ2UgYXQgJ2h0dHBzOi8vYXV0b21hdGlvbmV4ZXJjaXNlLmNvbS9sb2dpbicgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PU9wZW4rU2Fuczo0MDAsODAwLDMwMCw2MDAsNzAwJy4gVGhpcyByZXF1ZXN0IGhhcyBiZWVuIGJsb2NrZWQ7IHRoZSBjb250ZW50IG11c3QgYmUgc2VydmVkIG92ZXIgSFRUUFMuCltFUlJPUl0gTWl4ZWQgQ29udGVudDogVGhlIHBhZ2UgYXQgJ2h0dHBzOi8vYXV0b21hdGlvbmV4ZXJjaXNlLmNvbS9sb2dpbicgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PUFiZWwnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4KW0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tL2xvZ2luJyB3YXMgbG9hZGVkIG92ZXIgSFRUUFMsIGJ1dCByZXF1ZXN0ZWQgYW4gaW5zZWN1cmUgc3R5bGVzaGVldCAnaHR0cDovL2ZvbnRzLmdvb2dsZWFwaXMuY29tL2Nzcz9mYW1pbHk9Um9ib3RvOjQwMCwzMDAsNDAwaXRhbGljLDUwMCw3MDAsMTAwJy4gVGhpcyByZXF1ZXN0IGhhcyBiZWVuIGJsb2NrZWQ7IHRoZSBjb250ZW50IG11c3QgYmUgc2VydmVkIG92ZXIgSFRUUFMuCltFUlJPUl0gTWl4ZWQgQ29udGVudDogVGhlIHBhZ2UgYXQgJ2h0dHBzOi8vYXV0b21hdGlvbmV4ZXJjaXNlLmNvbS9sb2dpbicgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PU9wZW4rU2Fuczo0MDAsODAwLDMwMCw2MDAsNzAwJy4gVGhpcyByZXF1ZXN0IGhhcyBiZWVuIGJsb2NrZWQ7IHRoZSBjb250ZW50IG11c3QgYmUgc2VydmVkIG92ZXIgSFRUUFMuCltFUlJPUl0gTWl4ZWQgQ29udGVudDogVGhlIHBhZ2UgYXQgJ2h0dHBzOi8vYXV0b21hdGlvbmV4ZXJjaXNlLmNvbS9sb2dpbicgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PUFiZWwnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4="
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/naveen/workspace/assignments/test-results/artifacts/test-case-3-login-incorrec-c6d6e-entials-smoke-login-failure-chromium/test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/naveen/workspace/assignments/test-results/artifacts/test-case-3-login-incorrec-c6d6e-entials-smoke-login-failure-chromium/video.webm"
                         }
                       ]
                     }
@@ -411,73 +471,88 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 0,
+                      "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 11212,
+                      "duration": 19184,
                       "errors": [],
                       "stdout": [
                         {
-                          "text": "[2025-09-17T11:48:09.685Z] [STEP] [Login User with Correct Credentials] Step 1-3: Launch browser and verify home page\n"
+                          "text": "[2025-09-17T13:53:02.416Z] [STEP] [Login User with Correct Credentials] Step 1-3: Launch browser and verify home page\n"
                         },
                         {
-                          "text": "[2025-09-17T11:48:11.494Z] [STEP] [Login User with Correct Credentials] Step 4-5: Click Signup/Login and verify login section\n"
+                          "text": "[2025-09-17T13:53:06.907Z] [STEP] [Login User with Correct Credentials] Step 4-5: Click Signup/Login and verify login section\n"
                         },
                         {
-                          "text": "[2025-09-17T11:48:11.966Z] [STEP] [Login User with Correct Credentials] Step 6-7: Enter correct credentials and login\n"
+                          "text": "[2025-09-17T13:53:07.622Z] [STEP] [Login User with Correct Credentials] Step 6-7: Enter correct credentials and login\n"
                         },
                         {
-                          "text": "[2025-09-17T11:48:12.803Z] [STEP] [Login User with Correct Credentials] Step 8: Verify user is logged in\n"
+                          "text": "[2025-09-17T13:53:08.625Z] [STEP] [Login User with Correct Credentials] Step 8: Verify user is logged in\n"
                         },
                         {
-                          "text": "[2025-09-17T11:48:12.974Z] [STEP] [Login User with Correct Credentials] Step 9: Delete account for cleanup\n"
+                          "text": "[2025-09-17T13:53:08.903Z] [STEP] [Login User with Correct Credentials] Step 9: Delete account for cleanup\n"
                         },
                         {
-                          "text": "[2025-09-17T11:48:13.725Z] [STEP] [Login User with Correct Credentials] Step 10: Verify account deleted\n"
+                          "text": "[2025-09-17T13:53:09.998Z] [STEP] [Login User with Correct Credentials] Step 10: Verify account deleted\n"
                         },
                         {
-                          "text": "[2025-09-17T11:48:13.827Z] [INFO] [Login User with Correct Credentials] Test Case 4 completed successfully\n"
+                          "text": "[2025-09-17T13:53:10.178Z] [INFO] [Login User with Correct Credentials] Test Case 4 completed successfully\n"
                         }
                       ],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2025-09-17T11:48:03.037Z",
+                      "startTime": "2025-09-17T13:52:53.172Z",
                       "annotations": [],
                       "attachments": [
                         {
                           "name": "test-step",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MDkuNjg1Wl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggQ29ycmVjdCBDcmVkZW50aWFsc10gU3RlcCAxLTM6IExhdW5jaCBicm93c2VyIGFuZCB2ZXJpZnkgaG9tZSBwYWdl"
+                          "body": "WzIwMjUtMDktMTdUMTM6NTM6MDIuNDE2Wl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggQ29ycmVjdCBDcmVkZW50aWFsc10gU3RlcCAxLTM6IExhdW5jaCBicm93c2VyIGFuZCB2ZXJpZnkgaG9tZSBwYWdl"
                         },
                         {
                           "name": "test-step",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MTEuNDk0Wl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggQ29ycmVjdCBDcmVkZW50aWFsc10gU3RlcCA0LTU6IENsaWNrIFNpZ251cC9Mb2dpbiBhbmQgdmVyaWZ5IGxvZ2luIHNlY3Rpb24="
+                          "body": "WzIwMjUtMDktMTdUMTM6NTM6MDYuOTA3Wl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggQ29ycmVjdCBDcmVkZW50aWFsc10gU3RlcCA0LTU6IENsaWNrIFNpZ251cC9Mb2dpbiBhbmQgdmVyaWZ5IGxvZ2luIHNlY3Rpb24="
                         },
                         {
                           "name": "test-step",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MTEuOTY2Wl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggQ29ycmVjdCBDcmVkZW50aWFsc10gU3RlcCA2LTc6IEVudGVyIGNvcnJlY3QgY3JlZGVudGlhbHMgYW5kIGxvZ2lu"
+                          "body": "WzIwMjUtMDktMTdUMTM6NTM6MDcuNjIyWl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggQ29ycmVjdCBDcmVkZW50aWFsc10gU3RlcCA2LTc6IEVudGVyIGNvcnJlY3QgY3JlZGVudGlhbHMgYW5kIGxvZ2lu"
                         },
                         {
                           "name": "test-step",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MTIuODAzWl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggQ29ycmVjdCBDcmVkZW50aWFsc10gU3RlcCA4OiBWZXJpZnkgdXNlciBpcyBsb2dnZWQgaW4="
+                          "body": "WzIwMjUtMDktMTdUMTM6NTM6MDguNjI1Wl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggQ29ycmVjdCBDcmVkZW50aWFsc10gU3RlcCA4OiBWZXJpZnkgdXNlciBpcyBsb2dnZWQgaW4="
                         },
                         {
                           "name": "test-step",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MTIuOTc0Wl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggQ29ycmVjdCBDcmVkZW50aWFsc10gU3RlcCA5OiBEZWxldGUgYWNjb3VudCBmb3IgY2xlYW51cA=="
+                          "body": "WzIwMjUtMDktMTdUMTM6NTM6MDguOTAzWl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggQ29ycmVjdCBDcmVkZW50aWFsc10gU3RlcCA5OiBEZWxldGUgYWNjb3VudCBmb3IgY2xlYW51cA=="
                         },
                         {
                           "name": "test-step",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MTMuNzI1Wl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggQ29ycmVjdCBDcmVkZW50aWFsc10gU3RlcCAxMDogVmVyaWZ5IGFjY291bnQgZGVsZXRlZA=="
+                          "body": "WzIwMjUtMDktMTdUMTM6NTM6MDkuOTk4Wl0gW1NURVBdIFtMb2dpbiBVc2VyIHdpdGggQ29ycmVjdCBDcmVkZW50aWFsc10gU3RlcCAxMDogVmVyaWZ5IGFjY291bnQgZGVsZXRlZA=="
                         },
                         {
                           "name": "log-info",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MTMuODI3Wl0gW0lORk9dIFtMb2dpbiBVc2VyIHdpdGggQ29ycmVjdCBDcmVkZW50aWFsc10gVGVzdCBDYXNlIDQgY29tcGxldGVkIHN1Y2Nlc3NmdWxseQ=="
+                          "body": "WzIwMjUtMDktMTdUMTM6NTM6MTAuMTc4Wl0gW0lORk9dIFtMb2dpbiBVc2VyIHdpdGggQ29ycmVjdCBDcmVkZW50aWFsc10gVGVzdCBDYXNlIDQgY29tcGxldGVkIHN1Y2Nlc3NmdWxseQ=="
+                        },
+                        {
+                          "name": "console-logs",
+                          "contentType": "text/plain",
+                          "body": "W0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tLycgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PVJvYm90bzo0MDAsMzAwLDQwMGl0YWxpYyw1MDAsNzAwLDEwMCcuIFRoaXMgcmVxdWVzdCBoYXMgYmVlbiBibG9ja2VkOyB0aGUgY29udGVudCBtdXN0IGJlIHNlcnZlZCBvdmVyIEhUVFBTLgpbRVJST1JdIE1peGVkIENvbnRlbnQ6IFRoZSBwYWdlIGF0ICdodHRwczovL2F1dG9tYXRpb25leGVyY2lzZS5jb20vJyB3YXMgbG9hZGVkIG92ZXIgSFRUUFMsIGJ1dCByZXF1ZXN0ZWQgYW4gaW5zZWN1cmUgc3R5bGVzaGVldCAnaHR0cDovL2ZvbnRzLmdvb2dsZWFwaXMuY29tL2Nzcz9mYW1pbHk9T3BlbitTYW5zOjQwMCw4MDAsMzAwLDYwMCw3MDAnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4KW0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tLycgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PUFiZWwnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4KW1dBUk5JTkddIFtHcm91cE1hcmtlck5vdFNldChjcmJ1Zy5jb20vMjQyOTk5KSE6QTAyMDJBMDA2QzIxMDAwMF1BdXRvbWF0aWMgZmFsbGJhY2sgdG8gc29mdHdhcmUgV2ViR0wgaGFzIGJlZW4gZGVwcmVjYXRlZC4gUGxlYXNlIHVzZSB0aGUgLS1lbmFibGUtdW5zYWZlLXN3aWZ0c2hhZGVyIChhYm91dDpmbGFncyNlbmFibGUtdW5zYWZlLXN3aWZ0c2hhZGVyKSBmbGFnIHRvIG9wdCBpbiB0byBsb3dlciBzZWN1cml0eSBndWFyYW50ZWVzIGZvciB0cnVzdGVkIGNvbnRlbnQuCltXQVJOSU5HXSBbR3JvdXBNYXJrZXJOb3RTZXQoY3JidWcuY29tLzI0Mjk5OSkhOkEwNTAyQTAwNkMyMTAwMDBdQXV0b21hdGljIGZhbGxiYWNrIHRvIHNvZnR3YXJlIFdlYkdMIGhhcyBiZWVuIGRlcHJlY2F0ZWQuIFBsZWFzZSB1c2UgdGhlIC0tZW5hYmxlLXVuc2FmZS1zd2lmdHNoYWRlciAoYWJvdXQ6ZmxhZ3MjZW5hYmxlLXVuc2FmZS1zd2lmdHNoYWRlcikgZmxhZyB0byBvcHQgaW4gdG8gbG93ZXIgc2VjdXJpdHkgZ3VhcmFudGVlcyBmb3IgdHJ1c3RlZCBjb250ZW50LgpbRElSXSBTeW50YXhFcnJvcgpbSU5GT10gV2ViR1BVIGlzIGV4cGVyaW1lbnRhbCBvbiB0aGlzIHBsYXRmb3JtLiBTZWUgaHR0cHM6Ly9naXRodWIuY29tL2dwdXdlYi9ncHV3ZWIvd2lraS9JbXBsZW1lbnRhdGlvbi1TdGF0dXMjaW1wbGVtZW50YXRpb24tc3RhdHVzCltXQVJOSU5HXSBGYWlsZWQgdG8gY3JlYXRlIFdlYkdQVSBDb250ZXh0IFByb3ZpZGVyCltJTkZPXSBXZWJHUFUgaXMgZXhwZXJpbWVudGFsIG9uIHRoaXMgcGxhdGZvcm0uIFNlZSBodHRwczovL2dpdGh1Yi5jb20vZ3B1d2ViL2dwdXdlYi93aWtpL0ltcGxlbWVudGF0aW9uLVN0YXR1cyNpbXBsZW1lbnRhdGlvbi1zdGF0dXMKW1dBUk5JTkddIEZhaWxlZCB0byBjcmVhdGUgV2ViR1BVIENvbnRleHQgUHJvdmlkZXIKW0lORk9dIFdlYkdQVSBpcyBleHBlcmltZW50YWwgb24gdGhpcyBwbGF0Zm9ybS4gU2VlIGh0dHBzOi8vZ2l0aHViLmNvbS9ncHV3ZWIvZ3B1d2ViL3dpa2kvSW1wbGVtZW50YXRpb24tU3RhdHVzI2ltcGxlbWVudGF0aW9uLXN0YXR1cwpbV0FSTklOR10gRmFpbGVkIHRvIGNyZWF0ZSBXZWJHUFUgQ29udGV4dCBQcm92aWRlcgpbV0FSTklOR10gW0dyb3VwTWFya2VyTm90U2V0KGNyYnVnLmNvbS8yNDI5OTkpITpBMDIwMkEwMDZDMjEwMDAwXUF1dG9tYXRpYyBmYWxsYmFjayB0byBzb2Z0d2FyZSBXZWJHTCBoYXMgYmVlbiBkZXByZWNhdGVkLiBQbGVhc2UgdXNlIHRoZSAtLWVuYWJsZS11bnNhZmUtc3dpZnRzaGFkZXIgKGFib3V0OmZsYWdzI2VuYWJsZS11bnNhZmUtc3dpZnRzaGFkZXIpIGZsYWcgdG8gb3B0IGluIHRvIGxvd2VyIHNlY3VyaXR5IGd1YXJhbnRlZXMgZm9yIHRydXN0ZWQgY29udGVudC4KW0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tL2xvZ2luJyB3YXMgbG9hZGVkIG92ZXIgSFRUUFMsIGJ1dCByZXF1ZXN0ZWQgYW4gaW5zZWN1cmUgc3R5bGVzaGVldCAnaHR0cDovL2ZvbnRzLmdvb2dsZWFwaXMuY29tL2Nzcz9mYW1pbHk9Um9ib3RvOjQwMCwzMDAsNDAwaXRhbGljLDUwMCw3MDAsMTAwJy4gVGhpcyByZXF1ZXN0IGhhcyBiZWVuIGJsb2NrZWQ7IHRoZSBjb250ZW50IG11c3QgYmUgc2VydmVkIG92ZXIgSFRUUFMuCltFUlJPUl0gTWl4ZWQgQ29udGVudDogVGhlIHBhZ2UgYXQgJ2h0dHBzOi8vYXV0b21hdGlvbmV4ZXJjaXNlLmNvbS9sb2dpbicgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PU9wZW4rU2Fuczo0MDAsODAwLDMwMCw2MDAsNzAwJy4gVGhpcyByZXF1ZXN0IGhhcyBiZWVuIGJsb2NrZWQ7IHRoZSBjb250ZW50IG11c3QgYmUgc2VydmVkIG92ZXIgSFRUUFMuCltFUlJPUl0gTWl4ZWQgQ29udGVudDogVGhlIHBhZ2UgYXQgJ2h0dHBzOi8vYXV0b21hdGlvbmV4ZXJjaXNlLmNvbS9sb2dpbicgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PUFiZWwnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4KW0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tLycgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PVJvYm90bzo0MDAsMzAwLDQwMGl0YWxpYyw1MDAsNzAwLDEwMCcuIFRoaXMgcmVxdWVzdCBoYXMgYmVlbiBibG9ja2VkOyB0aGUgY29udGVudCBtdXN0IGJlIHNlcnZlZCBvdmVyIEhUVFBTLgpbRVJST1JdIE1peGVkIENvbnRlbnQ6IFRoZSBwYWdlIGF0ICdodHRwczovL2F1dG9tYXRpb25leGVyY2lzZS5jb20vJyB3YXMgbG9hZGVkIG92ZXIgSFRUUFMsIGJ1dCByZXF1ZXN0ZWQgYW4gaW5zZWN1cmUgc3R5bGVzaGVldCAnaHR0cDovL2ZvbnRzLmdvb2dsZWFwaXMuY29tL2Nzcz9mYW1pbHk9T3BlbitTYW5zOjQwMCw4MDAsMzAwLDYwMCw3MDAnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4KW0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tLycgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PUFiZWwnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4KW0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tL2RlbGV0ZV9hY2NvdW50JyB3YXMgbG9hZGVkIG92ZXIgSFRUUFMsIGJ1dCByZXF1ZXN0ZWQgYW4gaW5zZWN1cmUgc3R5bGVzaGVldCAnaHR0cDovL2ZvbnRzLmdvb2dsZWFwaXMuY29tL2Nzcz9mYW1pbHk9Um9ib3RvOjQwMCwzMDAsNDAwaXRhbGljLDUwMCw3MDAsMTAwJy4gVGhpcyByZXF1ZXN0IGhhcyBiZWVuIGJsb2NrZWQ7IHRoZSBjb250ZW50IG11c3QgYmUgc2VydmVkIG92ZXIgSFRUUFMuCltFUlJPUl0gTWl4ZWQgQ29udGVudDogVGhlIHBhZ2UgYXQgJ2h0dHBzOi8vYXV0b21hdGlvbmV4ZXJjaXNlLmNvbS9kZWxldGVfYWNjb3VudCcgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PU9wZW4rU2Fuczo0MDAsODAwLDMwMCw2MDAsNzAwJy4gVGhpcyByZXF1ZXN0IGhhcyBiZWVuIGJsb2NrZWQ7IHRoZSBjb250ZW50IG11c3QgYmUgc2VydmVkIG92ZXIgSFRUUFMuCltFUlJPUl0gTWl4ZWQgQ29udGVudDogVGhlIHBhZ2UgYXQgJ2h0dHBzOi8vYXV0b21hdGlvbmV4ZXJjaXNlLmNvbS9kZWxldGVfYWNjb3VudCcgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PUFiZWwnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4="
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/naveen/workspace/assignments/test-results/artifacts/test-case-4-login-correct--0ac3c-entials-smoke-login-success-chromium/test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/naveen/workspace/assignments/test-results/artifacts/test-case-4-login-correct--0ac3c-entials-smoke-login-success-chromium/video.webm"
                         }
                       ]
                     }
@@ -487,7 +562,7 @@
               ],
               "id": "cc04e007b35f7fd26588-fdfee2f20c9ca4e5d6b7",
               "file": "test-case-4-login-correct.spec.ts",
-              "line": 30,
+              "line": 32,
               "column": 7
             }
           ]
@@ -524,57 +599,72 @@
                   "projectName": "chromium",
                   "results": [
                     {
-                      "workerIndex": 0,
+                      "workerIndex": 1,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 14076,
+                      "duration": 23625,
                       "errors": [],
                       "stdout": [
                         {
-                          "text": "[2025-09-17T11:48:20.627Z] [STEP] [Register User with Existing Email] Step 1-3: Launch browser and verify home page\n"
+                          "text": "[2025-09-17T13:53:27.368Z] [STEP] [Register User with Existing Email] Step 1-3: Launch browser and verify home page\n"
                         },
                         {
-                          "text": "[2025-09-17T11:48:24.853Z] [STEP] [Register User with Existing Email] Step 4-5: Click Signup/Login and verify signup section\n"
+                          "text": "[2025-09-17T13:53:30.290Z] [STEP] [Register User with Existing Email] Step 4-5: Click Signup/Login and verify signup section\n"
                         },
                         {
-                          "text": "[2025-09-17T11:48:25.544Z] [STEP] [Register User with Existing Email] Step 6-7: Enter name and existing email, click Signup\n"
+                          "text": "[2025-09-17T13:53:31.154Z] [STEP] [Register User with Existing Email] Step 6-7: Enter name and existing email, click Signup\n"
                         },
                         {
-                          "text": "[2025-09-17T11:48:25.942Z] [STEP] [Register User with Existing Email] Step 8: Verify error message for existing email\n"
+                          "text": "[2025-09-17T13:53:31.637Z] [STEP] [Register User with Existing Email] Step 8: Verify error message for existing email\n"
                         },
                         {
-                          "text": "[2025-09-17T11:48:27.753Z] [INFO] [Register User with Existing Email] Test Case 5 completed successfully\n"
+                          "text": "[2025-09-17T13:53:35.229Z] [INFO] [Register User with Existing Email] Test Case 5 completed successfully\n"
                         }
                       ],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2025-09-17T11:48:14.268Z",
+                      "startTime": "2025-09-17T13:53:12.382Z",
                       "annotations": [],
                       "attachments": [
                         {
                           "name": "test-step",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MjAuNjI3Wl0gW1NURVBdIFtSZWdpc3RlciBVc2VyIHdpdGggRXhpc3RpbmcgRW1haWxdIFN0ZXAgMS0zOiBMYXVuY2ggYnJvd3NlciBhbmQgdmVyaWZ5IGhvbWUgcGFnZQ=="
+                          "body": "WzIwMjUtMDktMTdUMTM6NTM6MjcuMzY4Wl0gW1NURVBdIFtSZWdpc3RlciBVc2VyIHdpdGggRXhpc3RpbmcgRW1haWxdIFN0ZXAgMS0zOiBMYXVuY2ggYnJvd3NlciBhbmQgdmVyaWZ5IGhvbWUgcGFnZQ=="
                         },
                         {
                           "name": "test-step",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MjQuODUzWl0gW1NURVBdIFtSZWdpc3RlciBVc2VyIHdpdGggRXhpc3RpbmcgRW1haWxdIFN0ZXAgNC01OiBDbGljayBTaWdudXAvTG9naW4gYW5kIHZlcmlmeSBzaWdudXAgc2VjdGlvbg=="
+                          "body": "WzIwMjUtMDktMTdUMTM6NTM6MzAuMjkwWl0gW1NURVBdIFtSZWdpc3RlciBVc2VyIHdpdGggRXhpc3RpbmcgRW1haWxdIFN0ZXAgNC01OiBDbGljayBTaWdudXAvTG9naW4gYW5kIHZlcmlmeSBzaWdudXAgc2VjdGlvbg=="
                         },
                         {
                           "name": "test-step",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MjUuNTQ0Wl0gW1NURVBdIFtSZWdpc3RlciBVc2VyIHdpdGggRXhpc3RpbmcgRW1haWxdIFN0ZXAgNi03OiBFbnRlciBuYW1lIGFuZCBleGlzdGluZyBlbWFpbCwgY2xpY2sgU2lnbnVw"
+                          "body": "WzIwMjUtMDktMTdUMTM6NTM6MzEuMTU0Wl0gW1NURVBdIFtSZWdpc3RlciBVc2VyIHdpdGggRXhpc3RpbmcgRW1haWxdIFN0ZXAgNi03OiBFbnRlciBuYW1lIGFuZCBleGlzdGluZyBlbWFpbCwgY2xpY2sgU2lnbnVw"
                         },
                         {
                           "name": "test-step",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MjUuOTQyWl0gW1NURVBdIFtSZWdpc3RlciBVc2VyIHdpdGggRXhpc3RpbmcgRW1haWxdIFN0ZXAgODogVmVyaWZ5IGVycm9yIG1lc3NhZ2UgZm9yIGV4aXN0aW5nIGVtYWls"
+                          "body": "WzIwMjUtMDktMTdUMTM6NTM6MzEuNjM3Wl0gW1NURVBdIFtSZWdpc3RlciBVc2VyIHdpdGggRXhpc3RpbmcgRW1haWxdIFN0ZXAgODogVmVyaWZ5IGVycm9yIG1lc3NhZ2UgZm9yIGV4aXN0aW5nIGVtYWls"
                         },
                         {
                           "name": "log-info",
                           "contentType": "text/plain",
-                          "body": "WzIwMjUtMDktMTdUMTE6NDg6MjcuNzUzWl0gW0lORk9dIFtSZWdpc3RlciBVc2VyIHdpdGggRXhpc3RpbmcgRW1haWxdIFRlc3QgQ2FzZSA1IGNvbXBsZXRlZCBzdWNjZXNzZnVsbHk="
+                          "body": "WzIwMjUtMDktMTdUMTM6NTM6MzUuMjI5Wl0gW0lORk9dIFtSZWdpc3RlciBVc2VyIHdpdGggRXhpc3RpbmcgRW1haWxdIFRlc3QgQ2FzZSA1IGNvbXBsZXRlZCBzdWNjZXNzZnVsbHk="
+                        },
+                        {
+                          "name": "console-logs",
+                          "contentType": "text/plain",
+                          "body": "W0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tLycgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PVJvYm90bzo0MDAsMzAwLDQwMGl0YWxpYyw1MDAsNzAwLDEwMCcuIFRoaXMgcmVxdWVzdCBoYXMgYmVlbiBibG9ja2VkOyB0aGUgY29udGVudCBtdXN0IGJlIHNlcnZlZCBvdmVyIEhUVFBTLgpbRVJST1JdIE1peGVkIENvbnRlbnQ6IFRoZSBwYWdlIGF0ICdodHRwczovL2F1dG9tYXRpb25leGVyY2lzZS5jb20vJyB3YXMgbG9hZGVkIG92ZXIgSFRUUFMsIGJ1dCByZXF1ZXN0ZWQgYW4gaW5zZWN1cmUgc3R5bGVzaGVldCAnaHR0cDovL2ZvbnRzLmdvb2dsZWFwaXMuY29tL2Nzcz9mYW1pbHk9T3BlbitTYW5zOjQwMCw4MDAsMzAwLDYwMCw3MDAnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4KW0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tLycgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PUFiZWwnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4KW1dBUk5JTkddIFtHcm91cE1hcmtlck5vdFNldChjcmJ1Zy5jb20vMjQyOTk5KSE6QTBGMDI5MDA2QzIxMDAwMF1BdXRvbWF0aWMgZmFsbGJhY2sgdG8gc29mdHdhcmUgV2ViR0wgaGFzIGJlZW4gZGVwcmVjYXRlZC4gUGxlYXNlIHVzZSB0aGUgLS1lbmFibGUtdW5zYWZlLXN3aWZ0c2hhZGVyIChhYm91dDpmbGFncyNlbmFibGUtdW5zYWZlLXN3aWZ0c2hhZGVyKSBmbGFnIHRvIG9wdCBpbiB0byBsb3dlciBzZWN1cml0eSBndWFyYW50ZWVzIGZvciB0cnVzdGVkIGNvbnRlbnQuCltFUlJPUl0gTWl4ZWQgQ29udGVudDogVGhlIHBhZ2UgYXQgJ2h0dHBzOi8vYXV0b21hdGlvbmV4ZXJjaXNlLmNvbS9sb2dpbicgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PVJvYm90bzo0MDAsMzAwLDQwMGl0YWxpYyw1MDAsNzAwLDEwMCcuIFRoaXMgcmVxdWVzdCBoYXMgYmVlbiBibG9ja2VkOyB0aGUgY29udGVudCBtdXN0IGJlIHNlcnZlZCBvdmVyIEhUVFBTLgpbRVJST1JdIE1peGVkIENvbnRlbnQ6IFRoZSBwYWdlIGF0ICdodHRwczovL2F1dG9tYXRpb25leGVyY2lzZS5jb20vbG9naW4nIHdhcyBsb2FkZWQgb3ZlciBIVFRQUywgYnV0IHJlcXVlc3RlZCBhbiBpbnNlY3VyZSBzdHlsZXNoZWV0ICdodHRwOi8vZm9udHMuZ29vZ2xlYXBpcy5jb20vY3NzP2ZhbWlseT1PcGVuK1NhbnM6NDAwLDgwMCwzMDAsNjAwLDcwMCcuIFRoaXMgcmVxdWVzdCBoYXMgYmVlbiBibG9ja2VkOyB0aGUgY29udGVudCBtdXN0IGJlIHNlcnZlZCBvdmVyIEhUVFBTLgpbRVJST1JdIE1peGVkIENvbnRlbnQ6IFRoZSBwYWdlIGF0ICdodHRwczovL2F1dG9tYXRpb25leGVyY2lzZS5jb20vbG9naW4nIHdhcyBsb2FkZWQgb3ZlciBIVFRQUywgYnV0IHJlcXVlc3RlZCBhbiBpbnNlY3VyZSBzdHlsZXNoZWV0ICdodHRwOi8vZm9udHMuZ29vZ2xlYXBpcy5jb20vY3NzP2ZhbWlseT1BYmVsJy4gVGhpcyByZXF1ZXN0IGhhcyBiZWVuIGJsb2NrZWQ7IHRoZSBjb250ZW50IG11c3QgYmUgc2VydmVkIG92ZXIgSFRUUFMuCltFUlJPUl0gTWl4ZWQgQ29udGVudDogVGhlIHBhZ2UgYXQgJ2h0dHBzOi8vYXV0b21hdGlvbmV4ZXJjaXNlLmNvbS9zaWdudXAnIHdhcyBsb2FkZWQgb3ZlciBIVFRQUywgYnV0IHJlcXVlc3RlZCBhbiBpbnNlY3VyZSBzdHlsZXNoZWV0ICdodHRwOi8vZm9udHMuZ29vZ2xlYXBpcy5jb20vY3NzP2ZhbWlseT1Sb2JvdG86NDAwLDMwMCw0MDBpdGFsaWMsNTAwLDcwMCwxMDAnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4KW0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tL3NpZ251cCcgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PU9wZW4rU2Fuczo0MDAsODAwLDMwMCw2MDAsNzAwJy4gVGhpcyByZXF1ZXN0IGhhcyBiZWVuIGJsb2NrZWQ7IHRoZSBjb250ZW50IG11c3QgYmUgc2VydmVkIG92ZXIgSFRUUFMuCltFUlJPUl0gTWl4ZWQgQ29udGVudDogVGhlIHBhZ2UgYXQgJ2h0dHBzOi8vYXV0b21hdGlvbmV4ZXJjaXNlLmNvbS9zaWdudXAnIHdhcyBsb2FkZWQgb3ZlciBIVFRQUywgYnV0IHJlcXVlc3RlZCBhbiBpbnNlY3VyZSBzdHlsZXNoZWV0ICdodHRwOi8vZm9udHMuZ29vZ2xlYXBpcy5jb20vY3NzP2ZhbWlseT1BYmVsJy4gVGhpcyByZXF1ZXN0IGhhcyBiZWVuIGJsb2NrZWQ7IHRoZSBjb250ZW50IG11c3QgYmUgc2VydmVkIG92ZXIgSFRUUFMuCltFUlJPUl0gTWl4ZWQgQ29udGVudDogVGhlIHBhZ2UgYXQgJ2h0dHBzOi8vYXV0b21hdGlvbmV4ZXJjaXNlLmNvbS8nIHdhcyBsb2FkZWQgb3ZlciBIVFRQUywgYnV0IHJlcXVlc3RlZCBhbiBpbnNlY3VyZSBzdHlsZXNoZWV0ICdodHRwOi8vZm9udHMuZ29vZ2xlYXBpcy5jb20vY3NzP2ZhbWlseT1Sb2JvdG86NDAwLDMwMCw0MDBpdGFsaWMsNTAwLDcwMCwxMDAnLiBUaGlzIHJlcXVlc3QgaGFzIGJlZW4gYmxvY2tlZDsgdGhlIGNvbnRlbnQgbXVzdCBiZSBzZXJ2ZWQgb3ZlciBIVFRQUy4KW0VSUk9SXSBNaXhlZCBDb250ZW50OiBUaGUgcGFnZSBhdCAnaHR0cHM6Ly9hdXRvbWF0aW9uZXhlcmNpc2UuY29tLycgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PU9wZW4rU2Fuczo0MDAsODAwLDMwMCw2MDAsNzAwJy4gVGhpcyByZXF1ZXN0IGhhcyBiZWVuIGJsb2NrZWQ7IHRoZSBjb250ZW50IG11c3QgYmUgc2VydmVkIG92ZXIgSFRUUFMuCltFUlJPUl0gTWl4ZWQgQ29udGVudDogVGhlIHBhZ2UgYXQgJ2h0dHBzOi8vYXV0b21hdGlvbmV4ZXJjaXNlLmNvbS8nIHdhcyBsb2FkZWQgb3ZlciBIVFRQUywgYnV0IHJlcXVlc3RlZCBhbiBpbnNlY3VyZSBzdHlsZXNoZWV0ICdodHRwOi8vZm9udHMuZ29vZ2xlYXBpcy5jb20vY3NzP2ZhbWlseT1BYmVsJy4gVGhpcyByZXF1ZXN0IGhhcyBiZWVuIGJsb2NrZWQ7IHRoZSBjb250ZW50IG11c3QgYmUgc2VydmVkIG92ZXIgSFRUUFMuCltFUlJPUl0gTWl4ZWQgQ29udGVudDogVGhlIHBhZ2UgYXQgJ2h0dHBzOi8vYXV0b21hdGlvbmV4ZXJjaXNlLmNvbS9kZWxldGVfYWNjb3VudCcgd2FzIGxvYWRlZCBvdmVyIEhUVFBTLCBidXQgcmVxdWVzdGVkIGFuIGluc2VjdXJlIHN0eWxlc2hlZXQgJ2h0dHA6Ly9mb250cy5nb29nbGVhcGlzLmNvbS9jc3M/ZmFtaWx5PVJvYm90bzo0MDAsMzAwLDQwMGl0YWxpYyw1MDAsNzAwLDEwMCcuIFRoaXMgcmVxdWVzdCBoYXMgYmVlbiBibG9ja2VkOyB0aGUgY29udGVudCBtdXN0IGJlIHNlcnZlZCBvdmVyIEhUVFBTLgpbRVJST1JdIE1peGVkIENvbnRlbnQ6IFRoZSBwYWdlIGF0ICdodHRwczovL2F1dG9tYXRpb25leGVyY2lzZS5jb20vZGVsZXRlX2FjY291bnQnIHdhcyBsb2FkZWQgb3ZlciBIVFRQUywgYnV0IHJlcXVlc3RlZCBhbiBpbnNlY3VyZSBzdHlsZXNoZWV0ICdodHRwOi8vZm9udHMuZ29vZ2xlYXBpcy5jb20vY3NzP2ZhbWlseT1PcGVuK1NhbnM6NDAwLDgwMCwzMDAsNjAwLDcwMCcuIFRoaXMgcmVxdWVzdCBoYXMgYmVlbiBibG9ja2VkOyB0aGUgY29udGVudCBtdXN0IGJlIHNlcnZlZCBvdmVyIEhUVFBTLgpbRVJST1JdIE1peGVkIENvbnRlbnQ6IFRoZSBwYWdlIGF0ICdodHRwczovL2F1dG9tYXRpb25leGVyY2lzZS5jb20vZGVsZXRlX2FjY291bnQnIHdhcyBsb2FkZWQgb3ZlciBIVFRQUywgYnV0IHJlcXVlc3RlZCBhbiBpbnNlY3VyZSBzdHlsZXNoZWV0ICdodHRwOi8vZm9udHMuZ29vZ2xlYXBpcy5jb20vY3NzP2ZhbWlseT1BYmVsJy4gVGhpcyByZXF1ZXN0IGhhcyBiZWVuIGJsb2NrZWQ7IHRoZSBjb250ZW50IG11c3QgYmUgc2VydmVkIG92ZXIgSFRUUFMu"
+                        },
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/naveen/workspace/assignments/test-results/artifacts/test-case-5-existing-email-e1fc6--smoke-registration-failure-chromium/test-finished-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "/home/naveen/workspace/assignments/test-results/artifacts/test-case-5-existing-email-e1fc6--smoke-registration-failure-chromium/video.webm"
                         }
                       ]
                     }
@@ -584,7 +674,7 @@
               ],
               "id": "fa77b1cd662a5b91ed64-383d74742cf31efd4047",
               "file": "test-case-5-existing-email.spec.ts",
-              "line": 28,
+              "line": 29,
               "column": 7
             }
           ]
@@ -594,11 +684,11 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2025-09-17T11:47:39.709Z",
-    "duration": 48748.14,
-    "expected": 5,
+    "startTime": "2025-09-17T13:50:12.985Z",
+    "duration": 203188.214,
+    "expected": 4,
     "skipped": 0,
-    "unexpected": 0,
+    "unexpected": 1,
     "flaky": 0
   }
 }

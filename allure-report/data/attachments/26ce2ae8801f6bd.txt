@@ -1,1 +1,0 @@
-[2025-09-17T11:48:02.705Z] [STEP] [Login User with Incorrect Credentials] Step 8: Verify error message is displayed

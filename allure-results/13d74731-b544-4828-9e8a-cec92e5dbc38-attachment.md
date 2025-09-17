@@ -1,0 +1,372 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e5]:
+      - link "Website for practice automation" [ref=e8] [cursor=pointer]:
+        - /url: /
+        - img "Website for practice automation" [ref=e9] [cursor=pointer]
+      - list [ref=e12]:
+        - listitem [ref=e13]:
+          - link " Home" [ref=e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e15] [cursor=pointer]: 
+            - text: Home
+        - listitem [ref=e16]:
+          - link " Products" [ref=e17] [cursor=pointer]:
+            - /url: /products
+            - generic [ref=e18] [cursor=pointer]: 
+            - text: Products
+        - listitem [ref=e19]:
+          - link " Cart" [ref=e20] [cursor=pointer]:
+            - /url: /view_cart
+            - generic [ref=e21] [cursor=pointer]: 
+            - text: Cart
+        - listitem [ref=e22]:
+          - link " Signup / Login" [ref=e23] [cursor=pointer]:
+            - /url: /login
+            - generic [ref=e24] [cursor=pointer]: 
+            - text: Signup / Login
+        - listitem [ref=e25]:
+          - link " Test Cases" [ref=e26] [cursor=pointer]:
+            - /url: /test_cases
+            - generic [ref=e27] [cursor=pointer]: 
+            - text: Test Cases
+        - listitem [ref=e28]:
+          - link " API Testing" [ref=e29] [cursor=pointer]:
+            - /url: /api_list
+            - generic [ref=e30] [cursor=pointer]: 
+            - text: API Testing
+        - listitem [ref=e31]:
+          - link " Video Tutorials" [ref=e32] [cursor=pointer]:
+            - /url: https://www.youtube.com/c/AutomationExercise
+            - generic [ref=e33] [cursor=pointer]: 
+            - text: Video Tutorials
+        - listitem [ref=e34]:
+          - link " Contact us" [ref=e35] [cursor=pointer]:
+            - /url: /contact_us
+            - generic [ref=e36] [cursor=pointer]: 
+            - text: Contact us
+  - generic [ref=e41]:
+    - heading "Enter Account Information" [level=2] [ref=e42]:
+      - generic [ref=e43]: Enter Account Information
+    - generic [ref=e44]:
+      - generic [ref=e45]:
+        - generic [ref=e46]: Title
+        - generic [ref=e48]:
+          - radio "Mr." [ref=e50]
+          - text: Mr.
+        - generic [ref=e52]:
+          - radio "Mrs." [ref=e54]
+          - text: Mrs.
+      - generic [ref=e55]:
+        - generic [ref=e56]:
+          - text: Name
+          - superscript [ref=e57]: "*"
+        - textbox "Name *" [ref=e58]: Naveen Kumar
+      - generic [ref=e59]:
+        - generic [ref=e60]:
+          - text: Email
+          - superscript [ref=e61]: "*"
+        - textbox "Email *" [disabled] [ref=e62]: newuser1758117034674896@example.com
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - text: Password
+          - superscript [ref=e65]: "*"
+        - textbox "Password *" [ref=e66]
+      - generic [ref=e67]:
+        - generic [ref=e68]: Date of Birth
+        - generic [ref=e69]:
+          - combobox [ref=e72]:
+            - option "Day" [selected]
+            - option "1"
+            - option "2"
+            - option "3"
+            - option "4"
+            - option "5"
+            - option "6"
+            - option "7"
+            - option "8"
+            - option "9"
+            - option "10"
+            - option "11"
+            - option "12"
+            - option "13"
+            - option "14"
+            - option "15"
+            - option "16"
+            - option "17"
+            - option "18"
+            - option "19"
+            - option "20"
+            - option "21"
+            - option "22"
+            - option "23"
+            - option "24"
+            - option "25"
+            - option "26"
+            - option "27"
+            - option "28"
+            - option "29"
+            - option "30"
+            - option "31"
+          - combobox [ref=e75]:
+            - option "Month" [selected]
+            - option "January"
+            - option "February"
+            - option "March"
+            - option "April"
+            - option "May"
+            - option "June"
+            - option "July"
+            - option "August"
+            - option "September"
+            - option "October"
+            - option "November"
+            - option "December"
+          - combobox [ref=e78]:
+            - option "Year" [selected]
+            - option "2021"
+            - option "2020"
+            - option "2019"
+            - option "2018"
+            - option "2017"
+            - option "2016"
+            - option "2015"
+            - option "2014"
+            - option "2013"
+            - option "2012"
+            - option "2011"
+            - option "2010"
+            - option "2009"
+            - option "2008"
+            - option "2007"
+            - option "2006"
+            - option "2005"
+            - option "2004"
+            - option "2003"
+            - option "2002"
+            - option "2001"
+            - option "2000"
+            - option "1999"
+            - option "1998"
+            - option "1997"
+            - option "1996"
+            - option "1995"
+            - option "1994"
+            - option "1993"
+            - option "1992"
+            - option "1991"
+            - option "1990"
+            - option "1989"
+            - option "1988"
+            - option "1987"
+            - option "1986"
+            - option "1985"
+            - option "1984"
+            - option "1983"
+            - option "1982"
+            - option "1981"
+            - option "1980"
+            - option "1979"
+            - option "1978"
+            - option "1977"
+            - option "1976"
+            - option "1975"
+            - option "1974"
+            - option "1973"
+            - option "1972"
+            - option "1971"
+            - option "1970"
+            - option "1969"
+            - option "1968"
+            - option "1967"
+            - option "1966"
+            - option "1965"
+            - option "1964"
+            - option "1963"
+            - option "1962"
+            - option "1961"
+            - option "1960"
+            - option "1959"
+            - option "1958"
+            - option "1957"
+            - option "1956"
+            - option "1955"
+            - option "1954"
+            - option "1953"
+            - option "1952"
+            - option "1951"
+            - option "1950"
+            - option "1949"
+            - option "1948"
+            - option "1947"
+            - option "1946"
+            - option "1945"
+            - option "1944"
+            - option "1943"
+            - option "1942"
+            - option "1941"
+            - option "1940"
+            - option "1939"
+            - option "1938"
+            - option "1937"
+            - option "1936"
+            - option "1935"
+            - option "1934"
+            - option "1933"
+            - option "1932"
+            - option "1931"
+            - option "1930"
+            - option "1929"
+            - option "1928"
+            - option "1927"
+            - option "1926"
+            - option "1925"
+            - option "1924"
+            - option "1923"
+            - option "1922"
+            - option "1921"
+            - option "1920"
+            - option "1919"
+            - option "1918"
+            - option "1917"
+            - option "1916"
+            - option "1915"
+            - option "1914"
+            - option "1913"
+            - option "1912"
+            - option "1911"
+            - option "1910"
+            - option "1909"
+            - option "1908"
+            - option "1907"
+            - option "1906"
+            - option "1905"
+            - option "1904"
+            - option "1903"
+            - option "1902"
+            - option "1901"
+            - option "1900"
+      - generic [ref=e79]:
+        - checkbox "Sign up for our newsletter!" [ref=e80]
+        - generic [ref=e81] [cursor=pointer]: Sign up for our newsletter!
+      - generic [ref=e82]:
+        - checkbox "Receive special offers from our partners!" [ref=e83]
+        - generic [ref=e84] [cursor=pointer]: Receive special offers from our partners!
+      - heading "Address Information" [level=2] [ref=e85]:
+        - generic [ref=e86]: Address Information
+      - paragraph [ref=e87]:
+        - generic [ref=e88]:
+          - text: First name
+          - superscript [ref=e89]: "*"
+        - textbox "First name *" [ref=e90]
+      - paragraph [ref=e91]:
+        - generic [ref=e92]:
+          - text: Last name
+          - superscript [ref=e93]: "*"
+        - textbox "Last name *" [ref=e94]
+      - paragraph [ref=e95]:
+        - generic [ref=e96]: Company
+        - textbox "Company" [ref=e97]
+      - paragraph [ref=e98]:
+        - generic [ref=e99]:
+          - text: Address
+          - superscript [ref=e100]: "*"
+          - generic [ref=e101]: (Street address, P.O. Box, Company name, etc.)
+        - textbox "Address * (Street address, P.O. Box, Company name, etc.)" [ref=e102]
+      - paragraph [ref=e103]:
+        - generic [ref=e104]: Address 2
+        - textbox "Address 2" [ref=e105]
+      - paragraph [ref=e106]:
+        - generic [ref=e107]:
+          - text: Country
+          - superscript [ref=e108]: "*"
+        - combobox "Country *" [ref=e109]:
+          - option "India" [selected]
+          - option "United States"
+          - option "Canada"
+          - option "Australia"
+          - option "Israel"
+          - option "New Zealand"
+          - option "Singapore"
+      - paragraph [ref=e110]:
+        - generic [ref=e111]:
+          - text: State
+          - superscript [ref=e112]: "*"
+        - textbox "State *" [ref=e113]
+      - paragraph [ref=e114]:
+        - generic [ref=e115]:
+          - text: City
+          - superscript [ref=e116]: "*"
+        - textbox "City * Zipcode *" [ref=e117]
+      - paragraph [ref=e118]:
+        - generic [ref=e119]:
+          - text: Zipcode
+          - superscript [ref=e120]: "*"
+        - textbox [ref=e121]
+      - paragraph [ref=e122]:
+        - generic [ref=e123]:
+          - text: Mobile Number
+          - superscript [ref=e124]: "*"
+        - textbox "Mobile Number *" [ref=e125]
+      - button "Create Account" [ref=e126] [cursor=pointer]
+  - generic:
+    - insertion:
+      - generic:
+        - iframe
+  - contentinfo [ref=e127]:
+    - generic [ref=e132]:
+      - heading "Subscription" [level=2] [ref=e133]
+      - generic [ref=e134]:
+        - textbox "Your email address" [ref=e135]
+        - button "" [ref=e136] [cursor=pointer]:
+          - generic [ref=e137] [cursor=pointer]: 
+        - paragraph [ref=e138]:
+          - text: Get the most recent updates from
+          - text: our site and be updated your self...
+    - paragraph [ref=e142]: Copyright © 2021 All rights reserved
+  - text: 
+  - insertion [ref=e143]:
+    - iframe [ref=e146]:
+      - generic [ref=f1e3]:
+        - button [ref=f1e4]:
+          - img [ref=f1e5]
+        - generic [ref=f1e7]:
+          - generic [ref=f1e9]:
+            - generic [ref=f1e13]:
+              - button "Play video" [ref=f1e17] [cursor=pointer]:
+                - img [ref=f1e18] [cursor=pointer]
+              - button "Unmute video" [ref=f1e23] [cursor=pointer]
+            - button "Replay" [ref=f1e30]:
+              - img [ref=f1e32] [cursor=pointer]
+            - img [ref=f1e37]
+          - button "Learn more" [ref=f1e44] [cursor=pointer]
+  - insertion [ref=e147]:
+    - iframe [ref=e149]:
+      - iframe [ref=f2e1]:
+        - generic [ref=f3e2]:
+          - link "Advertisement" [ref=f3e4] [cursor=pointer]:
+            - /url: https://ad.doubleclick.net/pcs/click?xai=AKAOjsvRPn_KoDqD68Zk7aPtXZDM7i1iQO_2Z_hJ78efVlsKhaLGzOgwMIW0nKAuAGoNf1UB8OAni42wti8wR8xZ4v4C2hh45bdsn3IfBhDAd92XiYRzySEs3Zs9QzQzIwP1g16g3NFhJcpI3-y6kx5JxA0TliHGtBM-oIvCfRcJ65LDD8DxPMUdpf28_nOoOiCrhpcnMEezKSzxMvwHfaIaZzXIsNDidytgrp3Wp_DQ30VAik26xIW5NTTJChm71XSTUP1L0rfBQHrJ8v5q8veB5sGrftn9t_cFC_bXs2UeJXZp2UBXPWvrU4hOvLeXbCbk5Z2O-8uAjOxUiwGHs3LsN5e2MdUvLMil3OkczYrDvComws6Jg6LVh7STE3wJNAa6LkbvL8b00FQf1AGG4gPou86KunkjOkyDMUFWnViYkNvq_R8NiW7d9TKnhmJayaas5f8Uu5lH4nAdRlUxEib4t48LEVPHhQtq_rbs3LShec3B_a74dYQKW8auorgcBtHeyqZv0vWizv5qMxQivFirXc5qNYTCg-LIs_1HmlnLP5EL5JBoTcpHga8d3T8-hLLElSxU_UVmH1KCvmaD1-wsJB_1Fk7mCaWjpqrAuhdkttHz7YL3MtNnN3TVYePp1g0bRX_yEZWA16HN_6xSCjnJpPSpBL3wcrQFRi04ANKRA-ygzaoKqIYbfasgu9KrwrrV9sSyftNApjiuFNpeXpbOvuq14crxnQtLi23-nZG7gvKY6TAsWdcdpB9Yb3h3yHBlC80I5BkAF91cBGB3geay87ALOtpE9fY-ga3jUDtjIz7vSl2q8kEAXlTVBEYHs2Lpsjcx-c15sG_J0AlZcx3xZoyU1eM64AhJdcsCWpLl0T0pkcuo3QLnKFeg2rSMtgT0ySp5Nv-7sbx3EfdsyvaaOawwrKc8dGrotwrbr0D0wk6XjS3ALqE79kCyOJ07oZxbbhZqxkPvTw0xtmO_UQhMEfXkbmTo37DyohT97PMcwDEJqoRup5BQiKZprmp54PQw4PXw2MMxoVsIihj651sg9TiTZXDO4J3mCFgyJtZgHkIL3ASW_XbICWfdNZNWBawUd5wWMM59dMc8kNWTgxQTb8mpmxCZ9kV613DUpXqO4SG5tpRvjE4xtxkst6GYh6ndkoqmec7LBiOgn0T_vpke8Q3XKMOG2CXKmu4_BnMo2EXS_P463nHD3p2Evm20lN5vE_a0E_ICarE7TJdWAwQkb1vr8taYi3gcWhB-AyLiLfGmq15ry3AUgrPSk7CLNmWC4l2m17I_JKlAY533AAbp96CdHBB3HC_w3T2ljkpGpeVfrCPgIIyZ2XEr-inyDNq4ynewO3TeaSBwGh33eotE1pSKfu1Baw9i-y5wBkBqY__8F4y2dJsaft33hPKdukTMRPcFlMtGySIHM2LbGgCaI40SaT4F-JZ5iL3VlLMNTSWEHacQh5guzXouADGlzLeptW4toj33AveX_qw074jhFNa3us1Jr-wv-nSE2LfPH42Eeqq8bxBSMupd1QeNomCw1A41VOOa&sai=AMfl-YRnIhO_4PSzoZy4Gr2L-3libLsLv4yWiMRuD2GeY_OCFx8kNwjexC22iqVLJsC6COrhWNtOkBSB-ZDIKixbiravF1QWEupyaZ1H7Pr2gdSdTw6c7y4ABOpunBjpw_g5UlQGg19MYCUJTHx8DG3j2zcRraO5rGiz5jxncb2xKwp2xZsSK0b_YYzGeg_USR_d3eLAAUl3d4RRcTxEKpBY5EUdAvfifQ4d1y2yqhinkUGhhSJGAGxROFKm_uRvUIGx_vwxv8zUXfp8Y2Tlh-xQcS-H7aVmBBcKZpHEqN2cM2RU7Yo6GtWIJhvfyQEIqBQN05tQRQiRf-yximg-VhZCXDSQJGDnGhmNKBDdMnia7eMfggdt3J3LDyCzAqSELCM40S_pD7XTBvlM7WHKd70jm91IxBeaSi7taGpa3_zMekTsiaSRRD-0I8SykYZygkq0nYb9bYiTblEQsigYUTyspPR-Vi4-40qXgxfTOxZO-yJ_nD2pJhqrCHHsZ73Liv3ATJck5J5E6n5aiIn5svaPvxY4p1lY4HnifGW2r1zl7-6sE8xPxgtn4uOOewFf1wMOsK_naTq52b-a7z-8cWtDbaW1MxJQyR3onhyESzE&sig=Cg0ArKJSzPYxXOyLgG6a&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9hcHAubGluaw&urlfix=1&adurl=https://qz3yp.app.link/26dEk1vhGWb%3Fdclid%3D%25edclid!%26gad_source%3D7
+            - img "Advertisement" [ref=f3e5] [cursor=pointer]
+          - generic [ref=f3e6]:
+            - generic:
+              - img [ref=f3e10] [cursor=pointer]
+              - button [ref=f3e12] [cursor=pointer]:
+                - img [ref=f3e13] [cursor=pointer]
+    - img [ref=e151]
+  - insertion [ref=e157]:
+    - iframe [ref=e159]:
+      - iframe [ref=f4e1]:
+        - generic [ref=f5e2]:
+          - link "Advertisement" [ref=f5e4] [cursor=pointer]:
+            - /url: https://ad.doubleclick.net/pcs/click?xai=AKAOjsv1TaWvcuyDE_OXsIxNEWCjn8BkMMGOBFFFXY7AwQjNjz1LuPz9Q-p8psyLXPz1byk7Y-xw4948cjuJHEtZuC1aL7jZF1jb9aBOLlmSwEd8plh4Jj6XMb4OI0XNz_SBFNXJ6mQzZHCx3_2JGIWoVy7VHDEsyK7HQwI1n9o20jxnFIwXh9kJsBsF10N1eor9rJ5OjoUCFqmsFH90LOQ-zfzknfoCrva0ijfBgvSGQBLvG4YHSq0fS9HF4X7K5TRZmKqbOPNFQ68t-dYBH2EqG849or9UcQfCWIf-xDBXdNMNpmnyxHBlAdNWSJyVoducq5fcdKXZw1dLttWSfXI6plQVERKRlrBha_l1YI8zwTN2yyQtrehBbV-in_dKxNY5Fx1L-mnkhLEwBzI5vfOvGoDATRuYBUBHrywWNDHLyaoszMD05cPCwlx1-KxuTu-Cl61PEZ9KZnLlX4M-EqGyFNMtC-Z6KX7BKVDAn6FiRnjS4Hm1I9InpEWMjcF72Y_1MGLgd95IddbQGo6M3CDhsreZnyv318annmkXcqzgSnWsfveO9kaCTGVIwZSqO8o2i9cYsGhsLwwstqvmayeVvLsC0eTUEIh7g_IW417mFsYaQ4C21UF3ff34pfAcd5w7bXGWcoC-DVGYHI5fKjFDB4noPnbeTolANC2mhCuOwp_2xHl59xrLwpsJuSS6tHTzYWMcvlu5mptbtmN7vRFE3CwV2OIlm4aI402sWEkVfQrcfHSrgMC9z0hEjGQDJDMK2pPMK9hx7ZbubgbZcEQB1kmQG25cPmkT4DTelyl6_bKRH2U078xcijyXmuioFuqOSBUj8wpCSTej9BnSqhY_mI3M0IfK3C1QCsxl8EvhpDgv23AJDcG9shuAvXZFfNH4itxCbpHWaI0vMltzZYxaaDxMyFrBWW9J2UNlCPAHGFTPBc-wJEhsgOTRdy1LTeYINwsz-nmiW7OxmGOa2wKxHLXffGB8enghJlEd8Sg-FqipxuCpKrrsTGGGlJvj1_Wo-1uQGFf2SFWjt8U6JNGnXQq-DGRWFx4X_cTinMJGO5YT-VKQsNMBdcKCnteef0oDGTj1_NKuuPqQUZRjotSAugP7EGHZYgCmbfFZzC5Xg-HxWs8BADYMBmaAOk__vNDERVROCkIIvt9hKPzuWxa2fC5yWCEHiP4Wsu8szib46Fq_8RqEhTEeM-H_lp6uSWz2ZO6EKD15W4Jt0b_gJ3Se5SujtYK9FQjKJZxKYiHEebQdSp7cSxt9Ou3t-bbff_1WsUd54RHbViy2MCEWSDmnx0HJKLbLKT_daNkPjPl0fhHwWAWw4UnCAAHQGd5PgD4wCen3GPH2rFBSOYL3c7yoLsRSzhKi9e-5Y81IjVZPePGj1CPYCqwFlUOsAuojfe_Z2vnaUWxkU1MoJ3wj3u5n54GWTH6TSA8eEhA1n8U7sp2jXykq1fOGJ-Z-utilG0gkDOTB8Vj92FDjBJyrw-W25Ocq52JznuqeIqpXcJz2jjmxIzfuvqQIuJrhZkIeG-0oiXoIXVod&sai=AMfl-YSCnWw_Jt2FHZAS7X3nmIutgmz38ceZZzHZVrAHxtxB8NhWT3d-cWk5RpYGn5PiNCFwS1VcLLAVPU_zmFJAUoTy9b2VVbZdcmV38_A_f3dN4_gE-APO5QclqD3xIde0z6RH9JTe3SCDy7jjXgOAtrWM8UJ50hJKKTHhhnTmR4E7BkIKCyQa-k6-SW_riKsF3QXrzzyp5NIiTSLrnD9XYjGY1AwgrMKi1ISbzIREYSEi1ThPFa_lDl_c1WVgGGRZ3TTxd9RSuqfGb1qWln7VN0DEVMGVYfZDAwsZVdz56ITwqcoFQM9tbGIu_s8b70gTrxLfZOHIT2Gw-k6k1a90RBN0LYI_KAhXg0syYSdW52Y5nQrkLVW_PwobvEKpFHcB8YKr8mwXptRxkRl_8Nx9WecvW1frEW0fLrsCCLUvZCEdzNnoilo2EmiS3k2V3zvCVcWqsslyIruQev210N7RF3hpppE5yNW4N0Bvx4qpPn61MilMg4D2aoG40Zd8AH52Yppv8-5A00zRUU_6sXyTFhchNBjKVc7h-RDxIeDPpoBjNsye13Js9sahSgqr8ipWlMvFD-knDBqAvHNxkfsPGFkEW6HX297zUkdzs4w&sig=Cg0ArKJSzJ4IfiIMg5a2&fbs_aeid=%5Bgw_fbsaeid%5D&crd=aHR0cHM6Ly9hcHAubGluaw&urlfix=1&adurl=https://qz3yp.app.link/26dEk1vhGWb%3Fdclid%3D%25edclid!%26gad_source%3D7
+            - img "Advertisement" [ref=f5e5] [cursor=pointer]
+          - generic [ref=f5e6]:
+            - generic:
+              - img [ref=f5e10] [cursor=pointer]
+              - button [ref=f5e12] [cursor=pointer]:
+                - img [ref=f5e13] [cursor=pointer]
+    - img [ref=e161]
+```

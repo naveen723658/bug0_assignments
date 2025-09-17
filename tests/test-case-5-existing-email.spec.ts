@@ -7,6 +7,7 @@ import { logger } from '../utils/logger.util';
 
 test.describe('Test Case 5: Register User with Existing Email', () => {
   let existingUserData: any;
+  const consoleLogs: string[] = [];
 
   // Setup: Create an existing user first
   test.beforeEach(async ({ page }) => {
@@ -27,7 +28,11 @@ test.describe('Test Case 5: Register User with Existing Email', () => {
 
   test('should show error when registering with existing email @smoke @registration @failure', async ({ page }) => {
     logger.setTestName('Register User with Existing Email');
-
+    // Capture console messages during test execution
+    page.on('console', msg => {
+        const logMessage = `[${msg.type().toUpperCase()}] ${msg.text()}`;
+        consoleLogs.push(logMessage);
+    });
     const homePage = new HomePage(page);
     const loginPage = new LoginPage(page);
     const signupPage = new SignupPage(page);
@@ -53,6 +58,13 @@ test.describe('Test Case 5: Register User with Existing Email', () => {
         await signupPage.verifyAccountDeletedPage();
 
         logger.info('Test Case 5 completed successfully');
+        // console logs at the end (safe)
+        if (consoleLogs.length > 0) {
+            test.info().attach('console-logs', {
+                body: consoleLogs.join('\n'),
+                contentType: 'text/plain'
+            });
+        }
     } catch (error) {
         logger.error('Test Case 5 failed', error as Error);
         // Take screenshot on failure

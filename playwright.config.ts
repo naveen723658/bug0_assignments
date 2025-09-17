@@ -1,5 +1,7 @@
+/// <reference types="node" />
 import { defineConfig, devices } from '@playwright/test';
 import { TestConfig } from './config/test.config';
+
 
 const config = new TestConfig();
 
@@ -24,23 +26,25 @@ export default defineConfig({
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: 'on-first-retry',
 
-
     /* Screenshots */
-    screenshot: config.screenshots ? 'only-on-failure' : 'off',
+    // screenshot: config.screenshots ? 'only-on-failure' : 'off',
+    screenshot: config.screenshots ? 'on' : 'off',
 
     /* Video recording */
-    video: config.screenRecording ? 'retain-on-failure' : 'off',
+    video: config.screenRecording ? 'on' : 'off',
+    // video: config.screenRecording ? 'retain-on-failure' : 'off',
 
     viewport: {
-      width: config.browserWidth || 1920,  // or config.browserWidth if you added it
-      height: config.browserHeight || 1080  // or config.browserHeight if you added it
+      width: config.browserWidth || 1920, 
+      height: config.browserHeight || 1080 
     },
 
     /* Context options */
     contextOptions: {
       recordVideo: config.screenRecording ? {
         dir: 'test-results/videos',
-        size: { width: config.browserWidth || 1920, height: config.browserHeight || 1080 }
+        size: { width: config.browserWidth, height: config.browserHeight }
+
       } : undefined
     }
   },
@@ -104,6 +108,6 @@ export default defineConfig({
 
   /* Maximum time expect() should wait for the condition to be met. */
   expect: {
-    timeout: 6000
+    timeout: 60 * 1000 // 60 seconds
   }
 });

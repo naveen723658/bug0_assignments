@@ -1,0 +1,5 @@
+[2025-09-17T13:53:27.368Z] [STEP] [Register User with Existing Email] Step 1-3: Launch browser and verify home page
+[2025-09-17T13:53:30.290Z] [STEP] [Register User with Existing Email] Step 4-5: Click Signup/Login and verify signup section
+[2025-09-17T13:53:31.154Z] [STEP] [Register User with Existing Email] Step 6-7: Enter name and existing email, click Signup
+[2025-09-17T13:53:31.637Z] [STEP] [Register User with Existing Email] Step 8: Verify error message for existing email
+[2025-09-17T13:53:35.229Z] [INFO] [Register User with Existing Email] Test Case 5 completed successfully

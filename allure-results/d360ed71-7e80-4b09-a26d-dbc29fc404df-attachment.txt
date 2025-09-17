@@ -1,0 +1,7 @@
+[2025-09-17T13:53:02.416Z] [STEP] [Login User with Correct Credentials] Step 1-3: Launch browser and verify home page
+[2025-09-17T13:53:06.907Z] [STEP] [Login User with Correct Credentials] Step 4-5: Click Signup/Login and verify login section
+[2025-09-17T13:53:07.622Z] [STEP] [Login User with Correct Credentials] Step 6-7: Enter correct credentials and login
+[2025-09-17T13:53:08.625Z] [STEP] [Login User with Correct Credentials] Step 8: Verify user is logged in
+[2025-09-17T13:53:08.903Z] [STEP] [Login User with Correct Credentials] Step 9: Delete account for cleanup
+[2025-09-17T13:53:09.998Z] [STEP] [Login User with Correct Credentials] Step 10: Verify account deleted
+[2025-09-17T13:53:10.178Z] [INFO] [Login User with Correct Credentials] Test Case 4 completed successfully
